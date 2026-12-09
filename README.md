@@ -22,6 +22,14 @@
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-dark-a.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-light-a.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-light-a.svg" alt="" />
+  </picture>
+</p>
+
 ## 💻 Tecnologias
 
 <p align="center">
@@ -43,6 +51,14 @@
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-dark-b.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-light-b.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-light-b.svg" alt="" />
+  </picture>
+</p>
+
 ## 🚀 Projetos em destaque
 
 <div align="center">
@@ -61,6 +77,14 @@
 </picture>
   </a>
 </div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-dark-a.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-light-a.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/stars-light-a.svg" alt="" />
+  </picture>
+</p>
 
 ## 📈 Meu GitHub
 
