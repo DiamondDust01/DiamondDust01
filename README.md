@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Português](https://img.shields.io/badge/PORTUGU%C3%8AS-2563EB?style=for-the-badge)](README.md)
+[![Português](https://img.shields.io/badge/PORTUGU%C3%8AS-BR-FFDF00?style=for-the-badge&labelColor=009C3B)](README.md)
 &nbsp;
 [![English](https://img.shields.io/badge/ENGLISH-0F172A?style=for-the-badge)](README.en.md)
 
