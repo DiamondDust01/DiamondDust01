@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Português](https://img.shields.io/badge/PORTUGU%C3%8AS-BR-FFDF00?style=for-the-badge&labelColor=009C3B)](README.md)
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-pt-outline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-pt-outline-light.svg" /><img height="28" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-pt-outline-light.svg" alt="Português" /></picture></a>
 &nbsp;
 [![English](https://img.shields.io/badge/ENGLISH-2563EB?style=for-the-badge)](README.en.md)
 
