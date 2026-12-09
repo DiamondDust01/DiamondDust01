@@ -1,6 +1,8 @@
 <div align="center">
 
-🇧🇷 Português · [🇺🇸 English](README.en.md)
+[![Português](https://img.shields.io/badge/PORTUGU%C3%8AS-2563EB?style=for-the-badge)](README.md)
+&nbsp;
+[![English](https://img.shields.io/badge/ENGLISH-0F172A?style=for-the-badge)](README.en.md)
 
 <br>
 
