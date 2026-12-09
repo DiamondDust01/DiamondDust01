@@ -2,7 +2,7 @@
 
 [![Português](https://img.shields.io/badge/PORTUGU%C3%8AS-BR-FFDF00?style=for-the-badge&labelColor=009C3B)](README.md)
 &nbsp;
-[![English](https://img.shields.io/badge/ENGLISH-0F172A?style=for-the-badge)](README.en.md)
+<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-en-outline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-en-outline-light.svg" /><img height="28" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-en-outline-light.svg" alt="English" /></picture></a>
 
 <br>
 
