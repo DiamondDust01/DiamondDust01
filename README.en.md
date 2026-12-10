@@ -82,14 +82,6 @@
   </picture>
 </p>
 
-<p align="right">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=8B5CF6&label=VIEWS&labelColor=111827" />
-  <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=6D28D9&label=VIEWS&labelColor=57606A" />
-  <img align="middle" src="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=6D28D9&label=VIEWS&labelColor=57606A" alt="Views in light theme" />
-</picture>
-</p>
-
 </div>
 
 <p align="center">
@@ -101,6 +93,11 @@
 </p>
 
 <p align="center">
-  <em>Every project is one more step in the journey of turning curiosity into knowledge. Thanks for making it this far!</em><br>
+  <em>Every project is one more step in the journey of turning curiosity into knowledge. Thanks for making it this far!</em><br><br>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=8B5CF6&label=VIEWS&labelColor=111827" />
+  <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=6D28D9&label=VIEWS&labelColor=57606A" />
+  <img align="middle" src="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=6D28D9&label=VIEWS&labelColor=57606A" alt="Views in light theme" />
+</picture><br><br>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F172A&height=100&section=footer&animation=fadeIn" alt="" />
 </p>
