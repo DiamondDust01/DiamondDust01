@@ -93,6 +93,14 @@
 </div>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-dark-en.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg" />
+    <img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg" alt="Quote of the day" />
+  </picture>
+</p>
+
+<p align="center">
   <em>Every project is one more step in the journey of turning curiosity into knowledge. Thanks for making it this far!</em><br>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F172A&height=100&section=footer&animation=fadeIn" alt="" />
 </p>
