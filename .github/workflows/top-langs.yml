@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate language cards and rank
+      - name: Generate language cards, rank and quote
         env:
           GH_USER: DiamondDust01
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -22,11 +22,12 @@ jobs:
         run: |
           python scripts/top_langs.py
           python scripts/rank.py
+          python scripts/quote.py
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/top-langs-dark.svg assets/top-langs-light.svg assets/top-langs-dark-en.svg assets/top-langs-light-en.svg assets/rank.json
+          git add assets/top-langs-dark.svg assets/top-langs-light.svg assets/top-langs-dark-en.svg assets/top-langs-light-en.svg assets/rank.json assets/quote-dark.svg assets/quote-light.svg assets/quote-dark-en.svg assets/quote-light-en.svg
           git diff --cached --quiet || git commit -m "chore: update top languages cards"
           git push
