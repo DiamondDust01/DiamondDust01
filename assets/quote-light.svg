@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 137" role="img" aria-labelledby="title description">
+  <title id="title">FRASE DO DIA</title>
+  <desc id="description">A simplicidade é pré-requisito para a confiabilidade. — Edsger W. Dijkstra</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+  <rect x="1" y="1" width="898" height="135" rx="16" fill="url(#bg)" stroke="#d0d7de" stroke-width="2"/>
+  <rect x="28" y="26" width="4" height="85" rx="2" fill="url(#bar)"/>
+  <text x="48" y="38" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.5">FRASE DO DIA</text>
+  <text x="48" y="74" fill="#24292f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-style="italic">“A simplicidade é pré-requisito para a confiabilidade.”</text>
+  <text x="868" y="115" fill="#57606a" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="end">— Edsger W. Dijkstra</text>
+</svg>
