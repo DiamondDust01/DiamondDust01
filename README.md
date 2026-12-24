@@ -62,6 +62,14 @@
   <img width="49%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/visao-quimica-card-light-v2.svg" alt="Cartão da Visão Química em tema claro" />
 </picture>
   </a>
+  <br>
+  <a href="https://github.com/DiamondDust01">
+    <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-light.svg" />
+  <img width="99%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-light.svg" alt="Apresentação do jogo Derrote um Deus" />
+</picture>
+  </a>
 </div>
 
 ## 📈 Meu GitHub
