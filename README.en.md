@@ -28,9 +28,9 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tech-code-compact-en.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tech-code-compact-light-en.svg" />
-  <img width="64%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tech-code-compact-light-en.svg" alt="Code examples in light theme" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-en.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" />
+  <img width="64%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" alt="Tablet showing code examples in nine languages" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=4" />

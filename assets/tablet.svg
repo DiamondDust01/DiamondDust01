@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 466" role="img" aria-labelledby="title">
+  <title id="title">Tablet com código em nove linguagens</title>
+  <rect x="88" y="1" width="54" height="10" rx="3" fill="#4b5567"/>
+  <rect x="650" y="70" width="9" height="42" rx="3" fill="#4b5567"/>
+  <rect x="650" y="120" width="9" height="42" rx="3" fill="#4b5567"/>
+  <rect x="6" y="6" width="648" height="454" rx="38" fill="#1b1f27" stroke="#4b5567" stroke-width="3"/>
+  <rect x="32" y="32" width="596" height="402" rx="14" fill="#111827" stroke="#293548" stroke-width="2"/>
+  <circle cx="330" cy="19" r="4.5" fill="#0b0f19" stroke="#4b5567"/>
+  <text x="50" y="51" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">09:41</text>
+  <rect x="588" y="43" width="20" height="9" rx="2" fill="none" stroke="#94a3b8"/>
+  <rect x="590" y="45" width="13" height="5" fill="#34d399"/><rect x="609" y="45.5" width="2" height="4" fill="#94a3b8"/>
+  <text x="330" y="78" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle" letter-spacing="1.5">PRIMEIROS PASSOS · 9 LINGUAGENS</text>
+  <path d="M33 90 H627" stroke="#293548"/>
+  <rect x="48" y="105" width="564" height="31" rx="5" fill="#38bdf8" opacity=".14">
+    <animate attributeName="y" values="105;138;171;204;237;270;303;336;369" dur="9s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+  <text x="62" y="126" fill="#7dd3fc" font-family="Cascadia Code, Consolas, monospace" font-size="17">Python</text><text x="190" y="126" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">print("Olá, mundo!")</text><text x="62" y="159" fill="#facc15" font-family="Cascadia Code, Consolas, monospace" font-size="17">JavaScript</text><text x="190" y="159" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">console.log("Olá, mundo!");</text><text x="62" y="192" fill="#c084fc" font-family="Cascadia Code, Consolas, monospace" font-size="17">C#</text><text x="190" y="192" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">Console.WriteLine("Olá, mundo!");</text><text x="62" y="225" fill="#67e8f9" font-family="Cascadia Code, Consolas, monospace" font-size="17">C++</text><text x="190" y="225" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">std::cout &lt;&lt; "Olá, mundo!";</text><text x="62" y="258" fill="#93c5fd" font-family="Cascadia Code, Consolas, monospace" font-size="17">C</text><text x="190" y="258" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">printf("Olá, mundo!");</text><text x="62" y="291" fill="#fb923c" font-family="Cascadia Code, Consolas, monospace" font-size="17">Java</text><text x="190" y="291" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">System.out.println("Olá, mundo!");</text><text x="62" y="324" fill="#f97316" font-family="Cascadia Code, Consolas, monospace" font-size="17">HTML</text><text x="190" y="324" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">&lt;h1&gt;Olá, mundo!&lt;/h1&gt;</text><text x="62" y="357" fill="#60a5fa" font-family="Cascadia Code, Consolas, monospace" font-size="17">CSS</text><text x="190" y="357" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">body { color: #38bdf8; }</text><text x="62" y="390" fill="#a78bfa" font-family="Cascadia Code, Consolas, monospace" font-size="17">SQL</text><text x="190" y="390" fill="#e2e8f0" font-family="Cascadia Code, Consolas, monospace" font-size="17">SELECT 'Olá, mundo!';</text>
+  <rect x="270" y="444" width="120" height="5" rx="2.5" fill="#4b5567"/>
+</svg>
