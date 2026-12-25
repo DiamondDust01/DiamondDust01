@@ -63,7 +63,7 @@
 </picture>
   </a>
   <br>
-  <a href="https://github.com/DiamondDust01">
+  <a href="https://github.com/DiamondDust01/derrube-um-deus">
     <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-en.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-light-en.svg" />
