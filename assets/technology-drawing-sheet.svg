@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 500" role="img" aria-labelledby="title description">
 <title id="title">Folha de desenho com simbolos de tecnologia</title>
-<desc id="description">Uma folha presa por um prendedor, com doze simbolos de linguagens e ferramentas desenhados em tracos organicos e um lapis ao lado.</desc>
+<desc id="description">Uma folha presa por um prendedor, com simbolos de linguagens e ferramentas desenhados a mao, a palavra development em caligrafia e um lapis ao lado.</desc>
 <defs><filter id="paper-shadow" x="-20%" y="-10%" width="140%" height="130%"><feGaussianBlur stdDeviation="4"/></filter></defs>
 <rect x="17" y="17" width="326" height="470" rx="13" fill="#000" opacity=".28" filter="url(#paper-shadow)"/>
 <rect x="18" y="11" width="324" height="478" rx="11" fill="#faf8f1" stroke="#7c8798" stroke-width="1.5"/>
@@ -10,7 +10,7 @@
 <path d="M292 50l11-8m-7 13l12-9" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
 <text x="180" y="65" fill="#27364b" font-family="Segoe Script, Brush Script MT, cursive" font-size="18" font-weight="600" letter-spacing=".3" text-anchor="middle">Stack</text>
 <path d="M66 77c40 1 73-1 114 0s75 2 114 0" fill="none" stroke="#7c8da8" stroke-opacity=".55" stroke-linecap="round"/>
-<g transform="translate(90 126) rotate(-4)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-16-5v-6q0-5 5-5H5q5 0 5 5v6H-2q-6 0-6 6v5" stroke="#4c84bb" stroke-width="2.8"/><path d="M16 5v6q0 5-5 5H-5q-5 0-5-5V1h12q6 0 6-6v-5" stroke="#e0a13a" stroke-width="2.8"/><path d="M-16-5v-6q0-5 5-5H5q5 0 5 5v6H-2q-6 0-6 6m24 4v6q0 5-5 5H-5q-5 0-5-5V1" stroke="#65758b" stroke-width="1" opacity=".24" transform="translate(1 .8)"/><circle cx="5" cy="-11" r="1.4" fill="#4c84bb" stroke="none"/><circle cx="-5" cy="11" r="1.4" fill="#e0a13a" stroke="none"/></g>
+<g transform="translate(90 126) rotate(-4)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-13 2v-9q0-8 8-8H4q9 0 9 9v8H1q-9 0-9 9v4" stroke="#4c84bb" stroke-width="3.1"/><path d="M13-2v9q0 8-8 8H-4q-9 0-9-9v-8h12q9 0 9-9v-4" stroke="#e0a13a" stroke-width="3.1"/><path d="M-11-7q0-7 7-7h8q7 0 7 7v4" stroke="#8bb4dc" stroke-width="1" opacity=".8"/><path d="M11 7q0 7-7 7h-8q-7 0-7-7v-4" stroke="#f1c96e" stroke-width="1" opacity=".8"/><circle cx="6" cy="-12" r="1.6" fill="#4c84bb" stroke="none"/><circle cx="-6" cy="12" r="1.6" fill="#e0a13a" stroke="none"/></g>
 <g transform="translate(180 126) rotate(3)" fill="none" stroke="#9677b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-20-17c5 1 10 1 15 0v22c0 10-10 13-17 5m31-26c-7-5-17-3-17 4 0 5 8 6 14 8 8 3 6 12-1 14-5 2-11-1-15-4"/><path d="M-19-16c4 1 9 1 13 0m18 2c-7-4-14-2-14 3" opacity=".3" transform="translate(-.6 .8)"/></g>
 <g transform="translate(270 126) rotate(-4)" fill="none" stroke="#53667e" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7-17c-15-9-28 2-27 15 1 15 15 21 28 11m-1-25c-12-7-22 1-22 12 0 8 7 14 16 12" opacity=".42" transform="translate(-1 1)"/><path d="M12-15l-5 30m16-30-5 30M5-5h22M3 8h22"/></g>
 <g transform="translate(90 207) rotate(2)" fill="none" stroke="#3979ae" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-1-14c-8-6-21 1-22 13-1 13 12 21 23 14M4 0h6m-3-3v6m9-3h6m-3-3v6"/><path d="M-2-13c-8-5-19 2-20 12-1 11 9 18 19 14" opacity=".28" transform="translate(-.6 .8)"/></g>
@@ -23,6 +23,7 @@
 <g transform="translate(180 369) rotate(-2)" fill="none" stroke="#667b91" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M0-19c11 0 19 8 19 19S11 19 0 19-19 11-19 0-11-19 0-19z"/><path d="M-10-5l-2-8 8 3c3-1 6-1 9 0l8-3-2 8c3 3 4 7 3 11-1 6-7 10-14 10S-13 12-14 6c-1-4 0-8 4-11z"/><path d="M-7 0v1m14-1v1m-8 5c2 2 5 2 7 0" stroke-width="1.8"/><path d="M-18 1c0-10 7-17 17-17m18 13c2 9-4 17-12 19" opacity=".28" transform="translate(-.7 .7)"/></g>
 <g transform="translate(270 369) rotate(2)" fill="none" stroke="#4c83bd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18-17L2-4l-10-7-6 3v16l6 3L2 4l16 13 6-3v-28z"/><path d="M-8-11L2-2m-10 13L2 2M2-4l16-13M2 4l16 13" opacity=".42" transform="translate(.8 .8)"/><path d="M18-15L2-2-8-9l-5 2v14l5 2L2 2l16 13 5-2v-26z"/></g>
 <path d="M56 438c12-8 22 8 34 0s21 7 32 0" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
+<text x="140" y="450" fill="#526176" font-family="Segoe Script, Brush Script MT, cursive" font-size="17" font-weight="500" letter-spacing=".1">development</text>
 <g transform="rotate(-3 377 316)" stroke="#56657a" stroke-width="1.4" stroke-linejoin="round">
 <path d="M370 195 377 166 384 195Z" fill="#e7d3a8"/>
 <path d="m374.8 175.5 2.2-9.5 2.2 9.5Z" fill="#334155" stroke="none"/>
