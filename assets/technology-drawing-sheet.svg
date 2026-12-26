@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 500" role="img" aria-labelledby="title description">
 <title id="title">Folha de desenho com simbolos de tecnologia</title>
-<desc id="description">Uma folha presa por um prendedor, com doze simbolos de linguagens e ferramentas desenhados em tracos organicos.</desc>
+<desc id="description">Uma folha presa por um prendedor, com doze simbolos de linguagens e ferramentas desenhados em tracos organicos e um lapis ao lado.</desc>
 <defs><filter id="paper-shadow" x="-20%" y="-10%" width="140%" height="130%"><feGaussianBlur stdDeviation="4"/></filter></defs>
 <rect x="17" y="17" width="326" height="470" rx="13" fill="#000" opacity=".28" filter="url(#paper-shadow)"/>
 <rect x="18" y="11" width="324" height="478" rx="11" fill="#faf8f1" stroke="#7c8798" stroke-width="1.5"/>
@@ -23,6 +23,15 @@
 <g transform="translate(180 369) rotate(-2)" fill="none" stroke="#667b91" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M0-19c11 0 19 8 19 19S11 19 0 19-19 11-19 0-11-19 0-19z"/><path d="M-10-5l-2-8 8 3c3-1 6-1 9 0l8-3-2 8c3 3 4 7 3 11-1 6-7 10-14 10S-13 12-14 6c-1-4 0-8 4-11z"/><path d="M-7 0v1m14-1v1m-8 5c2 2 5 2 7 0" stroke-width="1.8"/><path d="M-18 1c0-10 7-17 17-17m18 13c2 9-4 17-12 19" opacity=".28" transform="translate(-.7 .7)"/></g>
 <g transform="translate(270 369) rotate(2)" fill="none" stroke="#4c83bd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18-17L2-4l-10-7-6 3v16l6 3L2 4l16 13 6-3v-28z"/><path d="M-8-11L2-2m-10 13L2 2M2-4l16-13M2 4l16 13" opacity=".42" transform="translate(.8 .8)"/><path d="M18-15L2-2-8-9l-5 2v14l5 2L2 2l16 13 5-2v-26z"/></g>
 <path d="M56 438c12-8 22 8 34 0s21 7 32 0" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
-<text x="180" y="458" fill="#526176" font-family="Segoe UI, Arial, sans-serif" font-size="7" font-weight="600" letter-spacing=".7" text-anchor="middle">STACK DE DESENVOLVIMENTO</text>
-<g transform="rotate(28 309 455)"><rect x="301" y="432" width="14" height="40" rx="2" fill="#f0c64d" stroke="#56657a"/><path d="M301 432h14l-7-10z" fill="#e6d3ab" stroke="#56657a"/><path d="M306 466h4v6h-4z" fill="#e98072"/><path d="M301 439h14" stroke="#fff3c4" stroke-width="2"/></g>
+<g transform="rotate(-3 377 316)" stroke="#56657a" stroke-width="1.4" stroke-linejoin="round">
+<path d="M370 195 377 166 384 195Z" fill="#e7d3a8"/>
+<path d="m374.8 175.5 2.2-9.5 2.2 9.5Z" fill="#334155" stroke="none"/>
+<path d="M370 195h14v243h-14z" fill="#efc34e"/>
+<path d="M371.5 197h3v239h-3z" fill="#ffe58c" stroke="none"/>
+<path d="M380 197h2v239h-2z" fill="#d99c27" stroke="none"/>
+<path d="M370 438h14v14h-14z" fill="#cbd5e1"/>
+<path d="M372 441v8m4-8v8m4-8v8m2-8v8" fill="none" stroke="#718096" stroke-width="1"/>
+<path d="M370 452h14v10q0 4-7 4t-7-4z" fill="#db7f7b"/>
+<path d="M372 454v7q0 2 2 3" fill="none" stroke="#f4b1a7" stroke-width="1.2"/>
+</g>
 </svg>

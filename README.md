@@ -32,9 +32,9 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-no-clock.svg" />
     <img width="60%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-no-clock.svg" alt="Tablet com exemplos de código em nove linguagens" />
   </picture><img width="4%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" />
-    <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" alt="Folha de desenho com simbolos de tecnologia em tracos organicos" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=pencil-side-v1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=pencil-side-v1" />
+    <img width="33%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=pencil-side-v1" alt="Folha de desenho com simbolos de tecnologia e um lapis ao lado" />
   </picture>
 </p>
 <p align="center"><em>Bibliotecas para análise de dados, machine learning e visualização.</em></p>
