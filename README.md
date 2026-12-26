@@ -26,19 +26,24 @@
 
 ## 💻 Tecnologias
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light.svg" />
-    <img width="64%" align="left" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light.svg" alt="Tablet com exemplos de código em nove linguagens" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=4" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=4" />
-    <img width="24%" align="right" hspace="28" vspace="76" src="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=4" alt="Ícones de tecnologias em tema claro" />
-  </picture>
-  <br clear="all" />
-</p>
+<table width="100%" border="0" cellpadding="0" cellspacing="0" style="border:0;border-collapse:collapse">
+  <tr>
+    <td width="64%" align="left" valign="middle" style="border:0;padding:0">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light.svg" />
+        <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light.svg" alt="Tablet com exemplos de código em nove linguagens" />
+      </picture>
+    </td>
+    <td width="36%" align="center" valign="middle" style="border:0;padding:0">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=4" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=4" />
+        <img width="67%" src="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=4" alt="Ícones de tecnologias em tema claro" />
+      </picture>
+    </td>
+  </tr>
+</table>
 <p align="center"><em>Bibliotecas para análise de dados, machine learning e visualização.</em></p>
 <p align="center">
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
