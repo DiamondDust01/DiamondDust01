@@ -107,8 +107,8 @@ LANGS = {
     "en": dict(idx=0, label="QUOTE OF THE DAY", suffix="-en"),
 }
 THEMES = {
-    "dark": dict(bg1="#fff2d6", bg2="#efe1c3", stroke="#c6b28a", label="#165a91", text="#29251f", muted="#675d4d", shadow=".18"),
-    "light": dict(bg1="#fffdf7", bg2="#f4eedf", stroke="#d8cbb1", label="#0969da", text="#24292f", muted="#57606a", shadow=".12"),
+    "dark": dict(bg1="#ffffff", bg2="#f8fbff", stroke="#9eafbf", label="#165a91", text="#24292f", muted="#57606a", rule="#d6e5f4", shadow=".18"),
+    "light": dict(bg1="#ffffff", bg2="#fcfdff", stroke="#cbd5e1", label="#0969da", text="#24292f", muted="#57606a", rule="#dbeafe", shadow=".12"),
 }
 FONT = "Segoe Script, Brush Script MT, cursive"
 
@@ -151,9 +151,13 @@ def render(text, author, label, t):
            f'  <title id="title">{escape(label)}</title>',
            f'  <desc id="description">{escape(text)} — {escape(author)}</desc>',
            f'  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>'
+           f'<pattern id="rules" width="{W}" height="{lh}" patternUnits="userSpaceOnUse" patternTransform="translate(0 30.5)"><path d="M0 24.5H{W}" stroke="{t["rule"]}" stroke-width="1"/></pattern>'
+           f'<clipPath id="paper-clip" clipPathUnits="userSpaceOnUse"><path d="{outline}"/></clipPath>'
            '</defs>',
            f'  <path d="{outline}" transform="translate(0 3)" fill="#000" opacity="{t["shadow"]}"/>',
-           f'  <path d="{outline}" fill="url(#bg)" stroke="{t["stroke"]}" stroke-width="2" stroke-linejoin="round"/>',
+           f'  <path d="{outline}" fill="url(#bg)"/>',
+           f'  <rect width="{W}" height="{H}" fill="url(#rules)" clip-path="url(#paper-clip)"/>',
+           f'  <path d="{outline}" fill="none" stroke="{t["stroke"]}" stroke-width="2" stroke-linejoin="round"/>',
            f'  <text x="48" y="38" fill="{t["label"]}" font-family="{FONT}" font-size="14" font-weight="600" letter-spacing=".5">{escape(label)}</text>']
     for i, ln in enumerate(lines):
         pre = "“" if i == 0 else ""
