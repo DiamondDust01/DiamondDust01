@@ -8,7 +8,7 @@
 <path d="M151 10h58v13h-58z" rx="4" fill="#3e4a5d"/><path d="M158 8h44v8h-44z" rx="4" fill="#64748b"/><circle cx="180" cy="12" r="2" fill="#cbd5e1"/>
 <path d="M46 47c8-8 16-8 23 0m-20 8c5 4 11 4 16 0" fill="none" stroke="#60a5fa" stroke-width="2" stroke-linecap="round"/>
 <path d="M292 50l11-8m-7 13l12-9" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
-<text x="180" y="65" fill="#27364b" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" text-anchor="middle">STACK</text>
+<text x="180" y="65" fill="#27364b" font-family="Segoe Script, Brush Script MT, cursive" font-size="18" font-weight="600" letter-spacing=".3" text-anchor="middle">Stack</text>
 <path d="M66 77c40 1 73-1 114 0s75 2 114 0" fill="none" stroke="#7c8da8" stroke-opacity=".55" stroke-linecap="round"/>
 <g transform="translate(90 126) rotate(-4)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-16-5v-6q0-5 5-5H5q5 0 5 5v6H-2q-6 0-6 6v5" stroke="#4c84bb" stroke-width="2.8"/><path d="M16 5v6q0 5-5 5H-5q-5 0-5-5V1h12q6 0 6-6v-5" stroke="#e0a13a" stroke-width="2.8"/><path d="M-16-5v-6q0-5 5-5H5q5 0 5 5v6H-2q-6 0-6 6m24 4v6q0 5-5 5H-5q-5 0-5-5V1" stroke="#65758b" stroke-width="1" opacity=".24" transform="translate(1 .8)"/><circle cx="5" cy="-11" r="1.4" fill="#4c84bb" stroke="none"/><circle cx="-5" cy="11" r="1.4" fill="#e0a13a" stroke="none"/></g>
 <g transform="translate(180 126) rotate(3)" fill="none" stroke="#9677b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-20-17c5 1 10 1 15 0v22c0 10-10 13-17 5m31-26c-7-5-17-3-17 4 0 5 8 6 14 8 8 3 6 12-1 14-5 2-11-1-15-4"/><path d="M-19-16c4 1 9 1 13 0m18 2c-7-4-14-2-14 3" opacity=".3" transform="translate(-.6 .8)"/></g>
