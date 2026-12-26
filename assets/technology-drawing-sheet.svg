@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 500" role="img" aria-labelledby="title description">
 <title id="title">Folha de desenho com simbolos de tecnologia</title>
-<desc id="description">Uma folha presa por um prendedor, com simbolos de linguagens e ferramentas desenhados a mao, a palavra development em caligrafia e um lapis de cor ao lado.</desc>
-<defs><filter id="paper-shadow" x="-20%" y="-10%" width="140%" height="130%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<desc id="description">Uma folha presa por um prendedor, com simbolos de linguagens e ferramentas desenhados a mao, a palavra development em caligrafia e um lapis de cor premium ao lado.</desc>
+<defs><filter id="paper-shadow" x="-20%" y="-10%" width="140%" height="130%"><feGaussianBlur stdDeviation="4"/></filter><linearGradient id="pencil-lacquer" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0" stop-color="#17335f"/><stop offset=".18" stop-color="#4f82ce"/><stop offset=".38" stop-color="#91c5f0"/><stop offset=".55" stop-color="#3b72ba"/><stop offset=".82" stop-color="#2c5798"/><stop offset="1" stop-color="#142d55"/></linearGradient><linearGradient id="pencil-wood" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0" stop-color="#eed9b0"/><stop offset="1" stop-color="#c9945d"/></linearGradient></defs>
 <rect x="17" y="17" width="326" height="470" rx="13" fill="#000" opacity=".28" filter="url(#paper-shadow)"/>
 <rect x="18" y="11" width="324" height="478" rx="11" fill="#faf8f1" stroke="#7c8798" stroke-width="1.5"/>
 <rect x="26" y="19" width="308" height="462" rx="6" fill="none" stroke="#e2dece"/>
@@ -24,11 +24,18 @@
 <g transform="translate(270 369) rotate(2)" fill="none" stroke="#4c83bd" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18-17L2-4l-10-7-6 3v16l6 3L2 4l16 13 6-3v-28z"/><path d="M-8-11L2-2m-10 13L2 2M2-4l16-13M2 4l16 13" opacity=".42" transform="translate(.8 .8)"/><path d="M18-15L2-2-8-9l-5 2v14l5 2L2 2l16 13 5-2v-26z"/></g>
 <path d="M56 438c12-8 22 8 34 0s21 7 32 0" fill="none" stroke="#60a5fa" stroke-width="1.5" stroke-linecap="round"/>
 <text x="294" y="450" text-anchor="end" fill="#526176" font-family="Segoe Script, Brush Script MT, cursive" font-size="17" font-weight="500" letter-spacing=".1">development</text>
-<g transform="rotate(-3 377 316)" stroke="#56657a" stroke-width="1.4" stroke-linejoin="round">
-<path d="M370 195 377 166 384 195Z" fill="#e7d3a8"/>
-<path d="m375 174 2-8 2 8Z" fill="#4f82ce" stroke="none"/>
-<path d="M370 195h14v260h-14z" fill="#4f82ce"/>
-<path d="M371.5 197h3v256h-3z" fill="#a8d4ff" stroke="none"/>
-<path d="M380 197h2v256h-2z" fill="#345da5" stroke="none"/>
+<g transform="rotate(-3 377 316)" stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 195 377 166 384 195Z" fill="url(#pencil-wood)" stroke="#75543a" stroke-width="1.2"/>
+<path d="m375.1 173.8 1.9-7.8 1.9 7.8Z" fill="#3269c8" stroke="#234a92" stroke-width=".7"/>
+<path d="M370 195h14v260h-14z" fill="url(#pencil-lacquer)" stroke="#203454" stroke-width="1.2"/>
+<path d="M371.4 197h2.1v256h-2.1z" fill="#c6e7ff" opacity=".8" stroke="none"/>
+<path d="M380.5 197h2.1v256h-2.1z" fill="#142d58" opacity=".72" stroke="none"/>
+<path d="M370.5 202h13" stroke="#d7bb78" stroke-width=".9" opacity=".95"/>
+<path d="M370.5 445h13" stroke="#d8bd7c" stroke-width="1.5"/>
+<path d="M370.5 448h13" stroke="#f1dfb6" stroke-width=".65"/>
+<path d="M377 300c2.6 2 3.2 4.8 0 7.8-3.1-2.5-2.5-5.8 0-7.8z" fill="#e1c47e" stroke="#b48b3a" stroke-width=".6"/>
+<path d="M377 310v4" stroke="#f1dfb6" stroke-width=".7"/>
+<path d="M371 191 377 169" stroke="#fff1d2" stroke-width=".7" opacity=".8"/>
+<path d="M383 191 377 169" stroke="#b98552" stroke-width=".8" opacity=".85"/>
 </g>
 </svg>
