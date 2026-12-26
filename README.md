@@ -35,7 +35,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=dark&perline=4" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=4" />
-    <img width="24%" align="right" hspace="34" vspace="76" src="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=4" alt="Ícones de tecnologias em tema claro" />
+    <img width="24%" align="right" hspace="28" vspace="76" src="https://skillicons.dev/icons?i=python%2Cjs%2Ccs%2Ccpp%2Cc%2Cjava%2Chtml%2Ccss%2Cmysql%2Cgit%2Cgithub%2Cvscode&theme=light&perline=4" alt="Ícones de tecnologias em tema claro" />
   </picture>
   <br clear="all" />
 </p>
