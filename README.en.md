@@ -32,9 +32,9 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" />
   <img width="60%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" alt="Tablet showing code examples in nine languages" />
 </picture><img width="4%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" />
-  <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" alt="Hand-drawn language and tool symbols on a sketch sheet" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" />
+  <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" alt="Hand-drawn language and tool symbols on a sketch sheet" />
 </picture>
 
 </p>
@@ -93,9 +93,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-dark-en.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg" />
-    <img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg" alt="Quote of the day" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-dark-en.svg?v=torn-paper-v1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg?v=torn-paper-v1" />
+    <img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg?v=torn-paper-v1" alt="Quote of the day" />
   </picture>
 </p>
 

@@ -2,7 +2,7 @@
 """Escolhe a frase do dia (rotação diária) e gera os cards SVG (PT/EN, tema escuro/claro).
 
 As frases em português são traduções livres das originais."""
-import datetime, os, textwrap
+import datetime, os, textwrap, random
 from html import escape
 
 OUT = os.environ.get("OUT_DIR", "assets")
@@ -107,21 +107,53 @@ LANGS = {
     "en": dict(idx=0, label="QUOTE OF THE DAY", suffix="-en"),
 }
 THEMES = {
-    "dark": dict(bg1="#111827", bg2="#15152d", stroke="#293548", label="#38bdf8", text="#e2e8f0", muted="#94a3b8"),
-    "light": dict(bg1="#ffffff", bg2="#f6f8fa", stroke="#d0d7de", label="#0969da", text="#24292f", muted="#57606a"),
+    "dark": dict(bg1="#fff2d6", bg2="#efe1c3", stroke="#c6b28a", label="#165a91", text="#29251f", muted="#675d4d", shadow=".18"),
+    "light": dict(bg1="#fffdf7", bg2="#f4eedf", stroke="#d8cbb1", label="#0969da", text="#24292f", muted="#57606a", shadow=".12"),
 }
 FONT = "Segoe UI, Arial, sans-serif"
+
+def torn_outline(width, height):
+    rng = random.Random(width * 1000 + height)
+    points = [(14, 13)]
+    x = 14
+    while x < width - 50:
+        x = min(width - 14, x + rng.randint(24, 39))
+        points.append((x, 13 + rng.randint(-5, 5)))
+    points[-1] = (width - 14, 13)
+
+    y = 13
+    while y < height - 23:
+        y = min(height - 12, y + rng.randint(12, 19))
+        points.append((width - 14 + rng.randint(-4, 4), y))
+
+    x = width - 14
+    while x > 40:
+        x = max(14, x - rng.randint(24, 39))
+        points.append((x, height - 12 + rng.randint(-5, 5)))
+    points.append((14, height - 12))
+
+    y = height - 12
+    while y > 24:
+        y = max(13, y - rng.randint(12, 19))
+        points.append((14 + rng.randint(-4, 4), y))
+
+    return "M" + " ".join(
+        f"{x} {y}" if i == 0 else f"L{x} {y}"
+        for i, (x, y) in enumerate(points)
+    ) + "Z"
 
 def render(text, author, label, t):
     lines = textwrap.wrap(text, 70)
     W, top, lh = 900, 66, 25
     H = top + lh * len(lines) + 46
+    outline = torn_outline(W, H)
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title description">',
            f'  <title id="title">{escape(label)}</title>',
            f'  <desc id="description">{escape(text)} — {escape(author)}</desc>',
            f'  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>'
            '<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>',
-           f'  <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="url(#bg)" stroke="{t["stroke"]}" stroke-width="2"/>',
+           f'  <path d="{outline}" transform="translate(0 3)" fill="#000" opacity="{t["shadow"]}"/>',
+           f'  <path d="{outline}" fill="url(#bg)" stroke="{t["stroke"]}" stroke-width="2" stroke-linejoin="round"/>',
            f'  <rect x="28" y="26" width="4" height="{H-52}" rx="2" fill="url(#bar)"/>',
            f'  <text x="48" y="38" fill="{t["label"]}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="2.5">{escape(label)}</text>']
     for i, ln in enumerate(lines):

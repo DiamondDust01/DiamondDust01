@@ -32,9 +32,9 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-no-clock.svg" />
     <img width="60%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-no-clock.svg" alt="Tablet com exemplos de código em nove linguagens" />
   </picture><img width="4%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" />
-    <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" alt="Folha de desenho com simbolos de tecnologia em tracos organicos" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" />
+    <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=3ee17fe9c9ce022d7af77be315b8ec91b06bd756" alt="Folha de desenho com simbolos de tecnologia em tracos organicos" />
   </picture>
 </p>
 <p align="center"><em>Bibliotecas para análise de dados, machine learning e visualização.</em></p>
@@ -91,9 +91,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light.svg" />
-    <img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light.svg" alt="Frase do dia" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-dark.svg?v=torn-paper-v1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light.svg?v=torn-paper-v1" />
+    <img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light.svg?v=torn-paper-v1" alt="Frase do dia" />
   </picture>
 </p>
 
