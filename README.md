@@ -30,11 +30,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-no-clock.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-no-clock.svg" />
-    <img width="62%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-no-clock.svg" alt="Tablet com exemplos de código em nove linguagens" />
-  </picture><img width="6%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture>
+    <img width="60%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-no-clock.svg" alt="Tablet com exemplos de código em nove linguagens" />
+  </picture><img width="4%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-foldable-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-foldable-light.svg" />
-    <img width="32%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-foldable-light.svg" alt="Celular dobrável aberto com ícones de linguagens e ferramentas" />
+    <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-foldable-light.svg" alt="Celular dobrável aberto com ícones de linguagens e ferramentas" />
   </picture>
 </p>
 <p align="center"><em>Bibliotecas para análise de dados, machine learning e visualização.</em></p>
