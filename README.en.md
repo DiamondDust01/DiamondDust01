@@ -41,7 +41,7 @@
 
 <p align="center"><em>Libraries for data analysis, machine learning and visualization</em></p>
 <p align="center">
-<img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle.svg?v=library-puzzle-v1" alt="Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter and Matplotlib shown as interlocking puzzle pieces" />
+<img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle.svg?v=library-puzzle-v3" alt="Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter and Matplotlib shown as interlocking puzzle pieces with round tabs" />
 </p>
 
 ## 🚀 Featured projects

@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 72" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 50" role="img" aria-labelledby="title description">
 <title id="title">Bibliotecas em peças de quebra-cabeça</title>
-<desc id="description">Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter e Matplotlib em peças coloridas que se encaixam.</desc>
-<g stroke="#fff" stroke-width="1.8" stroke-linejoin="round">
-<path d="M7 6H124V24C124 29 134 29 134 36S124 43 124 48V59Q124 66 117 66H7Q0 66 0 59V13Q0 6 7 6Z" fill="#150458"/>
-<path d="M124 6H248V24C248 29 258 29 258 36S248 43 248 48V66H124V48C124 43 134 43 134 36S124 29 124 24Z" fill="#013243"/>
-<path d="M248 6H372V24C372 29 382 29 382 36S372 43 372 48V66H248V48C248 43 258 43 258 36S248 29 248 24Z" fill="#d97808"/>
-<path d="M372 6H496V24C496 29 506 29 506 36S496 43 496 48V66H372V48C372 43 382 43 382 36S372 29 372 24Z" fill="#d95e00"/>
-<path d="M496 6H620V24C620 29 630 29 630 36S620 43 620 48V66H496V48C496 43 506 43 506 36S496 29 496 24Z" fill="#d95718"/>
-<path d="M620 6H737Q744 6 744 13V59Q744 66 737 66H620V48C620 43 630 43 630 36S620 29 620 24Z" fill="#11557c"/>
+<desc id="description">Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter e Matplotlib em peças coloridas de quebra-cabeça encaixadas.</desc>
+<g stroke="#fff" stroke-width="1.5" stroke-linejoin="round">
+<path d="M5 4H100V12C100 17 103 17 105 21C105 12 117 12 117 21C117 30 105 30 105 21C103 25 100 25 100 30V42Q100 46 96 46H5Q0 46 0 41V9Q0 4 5 4Z" fill="#150458"/>
+<path d="M100 4H200V12C200 17 203 17 205 21C205 12 217 12 217 21C217 30 205 30 205 21C203 25 200 25 200 30V46H100V30C100 25 103 25 105 21C105 30 117 30 117 21C117 12 105 12 105 21C103 17 100 17 100 12Z" fill="#013243"/>
+<path d="M200 4H300V12C300 17 303 17 305 21C305 12 317 12 317 21C317 30 305 30 305 21C303 25 300 25 300 30V46H200V30C200 25 203 25 205 21C205 30 217 30 217 21C217 12 205 12 205 21C203 17 200 17 200 12Z" fill="#d97808"/>
+<path d="M300 4H400V12C400 17 403 17 405 21C405 12 417 12 417 21C417 30 405 30 405 21C403 25 400 25 400 30V46H300V30C300 25 303 25 305 21C305 30 317 30 317 21C317 12 305 12 305 21C303 17 300 17 300 12Z" fill="#d95e00"/>
+<path d="M400 4H500V12C500 17 503 17 505 21C505 12 517 12 517 21C517 30 505 30 505 21C503 25 500 25 500 30V46H400V30C400 25 403 25 405 21C405 30 417 30 417 21C417 12 405 12 405 21C403 17 400 17 400 12Z" fill="#d95718"/>
+<path d="M500 4H595Q600 4 600 9V41Q600 46 595 46H500V30C500 25 503 25 505 21C505 30 517 30 517 21C517 12 505 12 505 21C503 17 500 17 500 12Z" fill="#11557c"/>
 </g>
 <g fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" dominant-baseline="middle">
-<text x="62" y="37" font-size="12">Pandas</text>
-<text x="186" y="37" font-size="12">NumPy</text>
-<text x="310" y="37" font-size="10.5">Scikit-learn</text>
-<text x="434" y="37" font-size="10.5">TensorFlow</text>
-<text x="558" y="37" font-size="12">Jupyter</text>
-<text x="682" y="37" font-size="10.5">Matplotlib</text>
+<text x="50" y="25" font-size="12">Pandas</text>
+<text x="150" y="25" font-size="12">NumPy</text>
+<text x="250" y="25" font-size="10">Scikit-learn</text>
+<text x="350" y="25" font-size="10">TensorFlow</text>
+<text x="450" y="25" font-size="12">Jupyter</text>
+<text x="550" y="25" font-size="10">Matplotlib</text>
 </g>
 </svg>
