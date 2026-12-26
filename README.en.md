@@ -32,9 +32,9 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" />
   <img width="60%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" alt="Tablet showing code examples in nine languages" />
 </picture><img width="4%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-foldable-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-foldable-light.svg" />
-  <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-foldable-light.svg" alt="Icons of languages and tools on an open foldable phone" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" />
+  <img width="30%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg" alt="Hand-drawn language and tool symbols on a sketch sheet" />
 </picture>
 
 </p>
