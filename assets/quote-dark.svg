@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 162" role="img" aria-labelledby="title description">
   <title id="title">FRASE DO DIA</title>
   <desc id="description">Um sistema complexo que funciona sempre evoluiu de um sistema simples que funcionava. — John Gall</desc>
-  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2d6"/><stop offset="1" stop-color="#efe1c3"/></linearGradient><linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2d6"/><stop offset="1" stop-color="#efe1c3"/></linearGradient></defs>
   <path d="M14 13 L41 12 L67 14 L96 12 L128 14 L157 17 L181 10 L214 13 L239 18 L266 9 L298 9 L330 15 L360 17 L387 15 L413 15 L438 18 L471 9 L508 10 L538 15 L563 9 L592 10 L619 9 L654 10 L678 18 L705 8 L729 9 L757 15 L795 8 L827 11 L886 13 L882 27 L884 46 L888 60 L886 75 L886 87 L887 99 L885 113 L888 132 L885 145 L859 150 L829 145 L794 146 L755 145 L726 147 L694 147 L670 153 L641 147 L605 147 L581 155 L544 153 L512 146 L482 147 L451 154 L417 152 L384 150 L350 151 L323 145 L295 154 L264 153 L228 146 L193 146 L156 152 L123 147 L94 147 L56 150 L30 147 L14 150 L12 133 L11 121 L12 109 L13 93 L18 78 L12 65 L11 48 L16 30 L13 13Z" transform="translate(0 3)" fill="#000" opacity=".18"/>
   <path d="M14 13 L41 12 L67 14 L96 12 L128 14 L157 17 L181 10 L214 13 L239 18 L266 9 L298 9 L330 15 L360 17 L387 15 L413 15 L438 18 L471 9 L508 10 L538 15 L563 9 L592 10 L619 9 L654 10 L678 18 L705 8 L729 9 L757 15 L795 8 L827 11 L886 13 L882 27 L884 46 L888 60 L886 75 L886 87 L887 99 L885 113 L888 132 L885 145 L859 150 L829 145 L794 146 L755 145 L726 147 L694 147 L670 153 L641 147 L605 147 L581 155 L544 153 L512 146 L482 147 L451 154 L417 152 L384 150 L350 151 L323 145 L295 154 L264 153 L228 146 L193 146 L156 152 L123 147 L94 147 L56 150 L30 147 L14 150 L12 133 L11 121 L12 109 L13 93 L18 78 L12 65 L11 48 L16 30 L13 13Z" fill="url(#bg)" stroke="#c6b28a" stroke-width="2" stroke-linejoin="round"/>
-  <rect x="28" y="26" width="4" height="110" rx="2" fill="url(#bar)"/>
-  <text x="48" y="38" fill="#165a91" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.5">FRASE DO DIA</text>
-  <text x="48" y="74" fill="#29251f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-style="italic">“Um sistema complexo que funciona sempre evoluiu de um sistema simples</text>
-  <text x="48" y="99" fill="#29251f" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-style="italic">que funcionava.”</text>
-  <text x="868" y="140" fill="#675d4d" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="end">— John Gall</text>
+  <text x="48" y="38" fill="#165a91" font-family="Segoe Script, Brush Script MT, cursive" font-size="14" font-weight="600" letter-spacing=".5">FRASE DO DIA</text>
+  <text x="48" y="74" fill="#29251f" font-family="Segoe Script, Brush Script MT, cursive" font-size="18">“Um sistema complexo que funciona sempre evoluiu de um</text>
+  <text x="48" y="99" fill="#29251f" font-family="Segoe Script, Brush Script MT, cursive" font-size="18">sistema simples que funcionava.”</text>
+  <text x="868" y="140" fill="#675d4d" font-family="Segoe Script, Brush Script MT, cursive" font-size="15" text-anchor="end">— John Gall</text>
 </svg>

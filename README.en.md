@@ -93,9 +93,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-dark-en.svg?v=torn-paper-v1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg?v=torn-paper-v1" />
-    <img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg?v=torn-paper-v1" alt="Quote of the day" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-dark-en.svg?v=torn-paper-v2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg?v=torn-paper-v2" />
+    <img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/quote-light-en.svg?v=torn-paper-v2" alt="Quote of the day" />
   </picture>
 </p>
 

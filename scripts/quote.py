@@ -110,7 +110,7 @@ THEMES = {
     "dark": dict(bg1="#fff2d6", bg2="#efe1c3", stroke="#c6b28a", label="#165a91", text="#29251f", muted="#675d4d", shadow=".18"),
     "light": dict(bg1="#fffdf7", bg2="#f4eedf", stroke="#d8cbb1", label="#0969da", text="#24292f", muted="#57606a", shadow=".12"),
 }
-FONT = "Segoe UI, Arial, sans-serif"
+FONT = "Segoe Script, Brush Script MT, cursive"
 
 def torn_outline(width, height):
     rng = random.Random(width * 1000 + height)
@@ -143,7 +143,7 @@ def torn_outline(width, height):
     ) + "Z"
 
 def render(text, author, label, t):
-    lines = textwrap.wrap(text, 70)
+    lines = textwrap.wrap(text, 60)
     W, top, lh = 900, 66, 25
     H = top + lh * len(lines) + 46
     outline = torn_outline(W, H)
@@ -151,16 +151,15 @@ def render(text, author, label, t):
            f'  <title id="title">{escape(label)}</title>',
            f'  <desc id="description">{escape(text)} — {escape(author)}</desc>',
            f'  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>'
-           '<linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>',
+           '</defs>',
            f'  <path d="{outline}" transform="translate(0 3)" fill="#000" opacity="{t["shadow"]}"/>',
            f'  <path d="{outline}" fill="url(#bg)" stroke="{t["stroke"]}" stroke-width="2" stroke-linejoin="round"/>',
-           f'  <rect x="28" y="26" width="4" height="{H-52}" rx="2" fill="url(#bar)"/>',
-           f'  <text x="48" y="38" fill="{t["label"]}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="2.5">{escape(label)}</text>']
+           f'  <text x="48" y="38" fill="{t["label"]}" font-family="{FONT}" font-size="14" font-weight="600" letter-spacing=".5">{escape(label)}</text>']
     for i, ln in enumerate(lines):
         pre = "“" if i == 0 else ""
         post = "”" if i == len(lines) - 1 else ""
-        out.append(f'  <text x="48" y="{top + 8 + i*lh}" fill="{t["text"]}" font-family="{FONT}" font-size="18" font-style="italic">{pre}{escape(ln)}{post}</text>')
-    out.append(f'  <text x="{W-32}" y="{H-22}" fill="{t["muted"]}" font-family="{FONT}" font-size="13" text-anchor="end">— {escape(author)}</text>')
+        out.append(f'  <text x="48" y="{top + 8 + i*lh}" fill="{t["text"]}" font-family="{FONT}" font-size="18">{pre}{escape(ln)}{post}</text>')
+    out.append(f'  <text x="{W-32}" y="{H-22}" fill="{t["muted"]}" font-family="{FONT}" font-size="15" text-anchor="end">— {escape(author)}</text>')
     out.append('</svg>\n')
     return "\n".join(out)
 
