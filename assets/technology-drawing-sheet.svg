@@ -33,8 +33,7 @@
 <path d="M370.5 202h13" stroke="#d7bb78" stroke-width=".9" opacity=".95"/>
 <path d="M370.5 445h13" stroke="#d8bd7c" stroke-width="1.5"/>
 <path d="M370.5 448h13" stroke="#f1dfb6" stroke-width=".65"/>
-<path d="M377 300c2.6 2 3.2 4.8 0 7.8-3.1-2.5-2.5-5.8 0-7.8z" fill="#e1c47e" stroke="#b48b3a" stroke-width=".6"/>
-<path d="M377 310v4" stroke="#f1dfb6" stroke-width=".7"/>
+<text x="377" y="325" transform="rotate(90 377 325)" text-anchor="middle" fill="#f4e3ba" font-family="Times New Roman, Times, serif" font-size="7.5" letter-spacing=".3">Programming turns ideas into reality</text>
 <path d="M371 191 377 169" stroke="#fff1d2" stroke-width=".7" opacity=".8"/>
 <path d="M383 191 377 169" stroke="#b98552" stroke-width=".8" opacity=".85"/>
 </g>
