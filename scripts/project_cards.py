@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Gera os cards SVG no formato Cyber / HUD Chanfrado para os dois primeiros projetos (ERCEMAPI e Visão Química) em Dark/Light e PT/EN."""
+"""Gera os cards SVG dos Projetos 01 e 02 (ERCEMAPI e Visão Química) no formato
+Opção 12A — Lousa Escolar Verde-Escura Clássica (Dark/Light e PT/EN)."""
 
 import os
 from html import escape
@@ -8,133 +9,234 @@ from html import escape
 OUT = os.environ.get("OUT_DIR", "assets")
 FONT_SANS = "Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif"
 FONT_MONO = "Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace"
+FONT_SCRIPT = "Segoe Script, 'Brush Script MT', cursive"
 
 
-def chamfer_path(x: float, y: float, w: float, h: float, cut: float) -> str:
-    return f"M{x+cut},{y} H{x+w} V{y+h-cut} L{x+w-cut},{y+h} H{x} V{y+cut} Z"
-
-
-def icon_computer(is_dark: bool, neon: str) -> str:
-    body_fill = "#080d18" if is_dark else "#1e293b"
-    scr_fill = "#132347" if is_dark else "#eff6ff"
-    code_col = "#7dd3fc" if is_dark else "#0284c7"
-    return (
-        f'<g transform="translate(426, 26)">'
-        f'  <path d="{chamfer_path(0, 0, 102, 82, 10)}" fill="{ "#0b1325" if is_dark else "#f1f5f9" }" stroke="{neon}" stroke-opacity=".45" stroke-width="1.4"/>'
-        f'  <circle cx="51" cy="41" r="32" fill="{neon}" opacity=".10">'
-        f'    <animate attributeName="r" values="28;35;28" dur="5s" repeatCount="indefinite"/>'
-        f'    <animate attributeName="opacity" values=".07;.18;.07" dur="5s" repeatCount="indefinite"/>'
-        f'  </circle>'
-        f'  <g transform="translate(-423, -24)" stroke="{neon}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
-        f'    <rect x="447" y="45" width="54" height="39" rx="5" fill="{body_fill}"/>'
-        f'    <rect x="452" y="50" width="44" height="29" rx="2" fill="{scr_fill}" stroke="none"/>'
-        f'    <circle cx="457" cy="55" r="1.3" fill="{neon}" stroke="none"/>'
-        f'    <circle cx="462" cy="55" r="1.3" fill="{neon}" stroke="none"/>'
-        f'    <circle cx="467" cy="55" r="1.3" fill="{neon}" stroke="none"/>'
-        f'    <path d="M464 62l-4 4 4 4m8-8 4 4-4 4m-2-9-3 10" fill="none" stroke="{code_col}" stroke-width="2.1"/>'
-        f'    <path d="M470 84v5m-8 0h24l4 4h-32z" fill="{body_fill}"/>'
-        f'  </g>'
-        f'</g>'
-    )
-
-
-def icon_atom(is_dark: bool, neon: str, core: str) -> str:
-    box_fill = "#08191e" if is_dark else "#ecfdf5"
-    return (
-        f'<g transform="translate(426, 26)">'
-        f'  <path d="{chamfer_path(0, 0, 102, 82, 10)}" fill="{box_fill}" stroke="{neon}" stroke-opacity=".45" stroke-width="1.4"/>'
-        f'  <g transform="translate(51, 41)" fill="none" stroke="{neon}" stroke-width="1.9" opacity="{".75" if is_dark else ".65"}">'
-        f'    <ellipse rx="32" ry="12"/>'
-        f'    <ellipse rx="32" ry="12" transform="rotate(60)"/>'
-        f'    <ellipse rx="32" ry="12" transform="rotate(120)"/>'
-        f'    <circle r="4.5" fill="{core}" stroke="none"/>'
-        f'    <circle cx="32" r="2.8" fill="{neon}" stroke="none"/>'
-        f'  </g>'
-        f'</g>'
-    )
-
-
-def render_cyber_project_card(
-    proj_num: str,
-    kicker: str,
-    title: str,
-    desc_meta: str,
-    subtitle: str,
-    tags: list[str],
-    cta: str,
-    neon1: str,
-    neon2: str,
-    theme: str,
-    icon_kind: str,
-    dur: str = "8s",
-) -> str:
-    is_dark = theme == "dark"
-    bg1 = "#090f1d" if is_dark else "#ffffff"
-    bg2 = ("#11192e" if icon_kind == "computer" else "#0c2027") if is_dark else ("#f8fafc" if icon_kind == "computer" else "#f2fbf9")
-    bdr = ("#1e2d45" if icon_kind == "computer" else "#1b3b42") if is_dark else ("#cbd5e1" if icon_kind == "computer" else "#b8dcd6")
-    txt = "#f8fafc" if is_dark else "#0f172a"
-    sub = "#cbd5e1" if is_dark else "#475569"
-    tag_bg = ("#111d35" if icon_kind == "computer" else "#0e292f") if is_dark else ("#eff6ff" if icon_kind == "computer" else "#e6f9f5")
-    term_bg = "#070b14" if is_dark else "#f1f5f9"
-    seg_off = "#1e293b" if is_dark else "#e2e8f0"
-
-    outer = chamfer_path(3, 3, 554, 274, 18)
-
-    # Barras segmentadas estilo Upgrade 2C ao lado do kicker
-    segs = "".join(
-        f'<rect x="{208 + s * 10}" y="35" width="7" height="5" rx="1" fill="{neon1 if s < 5 else seg_off}"/>'
-        for s in range(5)
-    )
-
-    # Chips chanfrados para as tags
-    tag_elems = []
-    tx = 34
-    for tg in tags:
-        tw = round(len(tg) * 7.8 + 26)
-        th = 28
-        ty = 180
-        tpoly = chamfer_path(tx, ty, tw, th, 6)
-        tag_elems.append(
-            f'  <path d="{tpoly}" fill="{tag_bg}" stroke="{neon1}" stroke-opacity=".55" stroke-width="1.3"/>\n'
-            f'  <text x="{tx + tw / 2:.1f}" y="{ty + 18.2}" fill="{neon1}" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">{escape(tg)}</text>'
+def card_texts(proj: str, lang: str) -> dict:
+    if proj == "ercemapi":
+        if lang == "pt":
+            return dict(
+                title="ERCEMAPI",
+                desc_meta="Lousa escolar ilustrada do projeto ERCEMAPI com grafo de busca e código Python.",
+                kicker="PROJETO 01  ·  Computação & Educação",
+                sub="Computação, educação e aprendizagem",
+                detail="Desafios OBI Quest e tutoria pedagógica com IA",
+                tags=["OBI", "IA", "WEB", "ANDROID", "WINDOWS"],
+                cta="Abrir repositório",
+                code1="def busca_obi(g, u):",
+                code2="    visitados.add(u)",
+                note="IA Tutor · O(V + E)",
+            )
+        return dict(
+            title="ERCEMAPI",
+            desc_meta="Illustrated school chalkboard card for ERCEMAPI with a search graph and Python snippet.",
+            kicker="PROJECT 01  ·  Computing & Education",
+            sub="Computing, education and learning",
+            detail="OBI Quest challenges and pedagogical AI tutoring",
+            tags=["OBI", "AI", "WEB", "ANDROID", "WINDOWS"],
+            cta="Open repository",
+            code1="def obi_search(g, u):",
+            code2="    visited.add(u)",
+            note="AI Tutor · O(V + E)",
         )
-        tx += tw + 8
+    if lang == "pt":
+        return dict(
+            title="Visão Química",
+            desc_meta="Lousa escolar ilustrada do projeto Visão Química com elemento IUPAC, Erlenmeyer e anel benzênico.",
+            kicker="PROJETO 02  ·  Ciências & Laboratório",
+            sub="Estudo e treino de Química",
+            detail="Trilhas por etapa, 477 questões e tabela IUPAC",
+            tags=["OFFLINE", "WEB", "ANDROID", "WINDOWS"],
+            cta="Explorar repositório",
+            elem_name="Carbono",
+            chem_l1="C₆H₆ · SMILES",
+            chem_l2="477 questões",
+        )
+    return dict(
+        title="Visão Química",
+        desc_meta="Illustrated school chalkboard card for Visão Química with IUPAC element, flask and benzene ring.",
+        kicker="PROJECT 02  ·  Science & Lab Study",
+        sub="Chemistry study and practice",
+        detail="Grade tracks, 477 questions & IUPAC periodic tools",
+        tags=["OFFLINE", "WEB", "ANDROID", "WINDOWS"],
+        cta="Explore repository",
+        elem_name="Carbon",
+        chem_l1="C₆H₆ · SMILES",
+        chem_l2="477 questions",
+    )
 
-    art = icon_computer(is_dark, neon1) if icon_kind == "computer" else icon_atom(is_dark, neon1, neon2)
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="title description">
-  <title id="title">{escape(title)}</title>
-  <desc id="description">{escape(desc_meta)}</desc>
+def palette_12a(proj: str, theme: str) -> dict:
+    is_dark = theme == "dark"
+    is_erc = proj == "ercemapi"
+    return dict(
+        b1="#1b3a2b",
+        b2="#132a1f",
+        dust="#e2f2e9",
+        frame_outer="#8c5a2b",
+        frame_inner="#a9713b",
+        corner="#5c3818",
+        tray_top="#9b6634",
+        tray_bot="#69411c",
+        txt="#f8fafc",
+        sub="#d9efe3",
+        c_main="#93c5fd" if is_erc else "#fde047",
+        c_sec="#fde047" if is_erc else "#86efac",
+        c_tert="#f9a8d4",
+        tag_bg="#0f2319",
+        shadow_op=".28" if is_dark else ".18",
+    )
+
+
+def chalk_illustration_ercemapi(p: dict, t: dict) -> str:
+    box_fill = p["tag_bg"]
+    # Todo o grupo fica entre x = 368 e x = 526 (17px de folga interna antes da moldura em x = 543)
+    return f'''
+    <g transform="translate(368, 34)" opacity=".82">
+      <!-- Grafo de busca OBI desenhado a giz -->
+      <g transform="translate(80, 44)" stroke="{p['c_main']}" stroke-width="1.9" fill="none" stroke-linecap="round">
+        <line x1="0" y1="-25" x2="-27" y2="8" stroke-dasharray="3 2"/>
+        <line x1="0" y1="-25" x2="27" y2="8"/>
+        <line x1="27" y1="8" x2="10" y2="37" stroke-dasharray="3 2"/>
+        <line x1="-27" y1="8" x2="-10" y2="37"/>
+
+        <circle cx="0" cy="-25" r="10" fill="{box_fill}" stroke="{p['c_sec']}" stroke-width="2"/>
+        <text x="0" y="-21.5" fill="{p['c_sec']}" stroke="none" font-family="{FONT_MONO}" font-size="9.5" font-weight="800" text-anchor="middle">s</text>
+
+        <circle cx="-27" cy="8" r="9" fill="{box_fill}"/>
+        <text x="-27" y="11.5" fill="{p['txt']}" stroke="none" font-family="{FONT_MONO}" font-size="9" font-weight="700" text-anchor="middle">u</text>
+
+        <circle cx="27" cy="8" r="9" fill="{box_fill}" stroke="{p['c_tert']}"/>
+        <text x="27" y="11.5" fill="{p['c_tert']}" stroke="none" font-family="{FONT_MONO}" font-size="9" font-weight="700" text-anchor="middle">v</text>
+
+        <circle cx="-10" cy="37" r="7" fill="{box_fill}"/>
+        <circle cx="10" cy="37" r="7" fill="{box_fill}" stroke="{p['c_sec']}"/>
+      </g>
+
+      <!-- Bloco de código a giz na lousa (largura 156 -> termina em x = 524, 19px antes da moldura) -->
+      <g transform="translate(0, 106)">
+        <rect x="0" y="0" width="156" height="54" rx="7" fill="{box_fill}" fill-opacity=".65" stroke="{p['c_main']}" stroke-opacity=".48" stroke-dasharray="4 3"/>
+        <text x="9" y="18.5" fill="{p['c_sec']}" font-family="{FONT_MONO}" font-size="9.4" font-weight="700">{escape(t['code1'])}</text>
+        <text x="9" y="33.5" fill="{p['txt']}" font-family="{FONT_MONO}" font-size="9.2">{escape(t['code2'])}</text>
+        <text x="9" y="47.5" fill="{p['c_main']}" font-family="{FONT_SCRIPT}" font-size="10.2">{escape(t['note'])}</text>
+      </g>
+    </g>'''
+
+
+def chalk_illustration_quimica(p: dict, t: dict) -> str:
+    box_fill = p["tag_bg"]
+    # Todo o grupo fica entre x = 374 e x = 524 (19px de folga limpa antes da moldura em x = 543!)
+    return f'''
+    <g transform="translate(374, 30)" opacity=".84">
+      <!-- Célula IUPAC do Carbono -->
+      <g transform="translate(0, 8)">
+        <rect x="0" y="0" width="64" height="70" rx="7" fill="{box_fill}" fill-opacity=".70" stroke="{p['c_sec']}" stroke-width="1.8"/>
+        <text x="7" y="14.5" fill="{p['c_sec']}" font-family="{FONT_MONO}" font-size="9.2" font-weight="800">6</text>
+        <text x="57" y="14.5" fill="{p['sub']}" font-family="{FONT_MONO}" font-size="8" text-anchor="end">12.01</text>
+        <text x="32" y="44" fill="{p['txt']}" font-family="{FONT_SANS}" font-size="24" font-weight="800" text-anchor="middle">C</text>
+        <text x="32" y="60.5" fill="{p['c_main']}" font-family="{FONT_SANS}" font-size="9" font-weight="700" text-anchor="middle">{escape(t['elem_name'])}</text>
+      </g>
+
+      <!-- Frasco Erlenmeyer borbulhando (centro em x = 374 + 114 = 488, borda direita em 510) -->
+      <g transform="translate(114, 47)" stroke="{p['c_main']}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M-9,-25 H9 M-5,-25 V-11 L-21,18 Q-24,24 -17,24 H17 Q24,24 21,18 L5,-11 V-25"/>
+        <path d="M-14,8 Q-5,4 0,8 T14,8 L19,17 Q21,21 16,21 H-16 Q-21,21 -19,17 Z" fill="{p['c_main']}" fill-opacity=".30" stroke="none"/>
+        <circle cx="-4" cy="14.5" r="2.1" fill="{p['c_sec']}" stroke="none"/>
+        <circle cx="5" cy="11.5" r="1.7" fill="{p['txt']}" stroke="none"/>
+        <circle cx="2" cy="-3" r="1.9" fill="{p['c_sec']}" stroke="none"/>
+        <circle cx="-3" cy="-15" r="1.5" fill="{p['c_tert']}" stroke="none"/>
+      </g>
+
+      <!-- Anel de Benzeno + Legenda compacta contida dentro de um quadro tracejado (largura 148 -> termina em x = 522!) -->
+      <g transform="translate(0, 98)">
+        <rect x="0" y="0" width="148" height="58" rx="7" fill="{box_fill}" fill-opacity=".60" stroke="{p['c_sec']}" stroke-opacity=".45" stroke-dasharray="4 3"/>
+        <g transform="translate(24, 29)" stroke="{p['c_main']}" stroke-width="1.7" fill="none">
+          <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8"/>
+          <circle cx="0" cy="0" r="7.5" stroke="{p['c_sec']}" stroke-dasharray="3.5 2"/>
+        </g>
+        <text x="47" y="24.5" fill="{p['txt']}" font-family="{FONT_MONO}" font-size="10.2" font-weight="700">{escape(t['chem_l1'])}</text>
+        <text x="47" y="42.5" fill="{p['c_sec']}" font-family="{FONT_SCRIPT}" font-size="10.8">{escape(t['chem_l2'])}</text>
+      </g>
+    </g>'''
+
+
+def render_lousa_12a(proj: str, theme: str, lang: str) -> str:
+    t = card_texts(proj, lang)
+    p = palette_12a(proj, theme)
+
+    pills = []
+    px = 34
+    for tg in t["tags"]:
+        pw = round(len(tg) * 7.5 + 20)
+        pills.append(
+            f'    <rect x="{px}" y="190" width="{pw}" height="25" rx="6" fill="{p["tag_bg"]}" fill-opacity=".55" stroke="{p["c_main"]}" stroke-opacity=".72" stroke-width="1.4"/>\n'
+            f'    <text x="{px + pw / 2:.1f}" y="206.5" fill="{p["c_main"]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" text-anchor="middle">{escape(tg)}</text>'
+        )
+        px += pw + 7
+
+    right_art = chalk_illustration_ercemapi(p, t) if proj == "ercemapi" else chalk_illustration_quimica(p, t)
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 284" role="img" aria-labelledby="title description">
+  <title id="title">{escape(t['title'])}</title>
+  <desc id="description">{escape(t['desc_meta'])}</desc>
   <defs>
-    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="{bg1}"/>
-      <stop offset="100%" stop-color="{bg2}"/>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="{p['b1']}"/>
+      <stop offset="100%" stop-color="{p['b2']}"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="{neon1}"/>
-      <stop offset="100%" stop-color="{neon2}"/>
+    <linearGradient id="fr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="{p['frame_inner']}"/>
+      <stop offset="100%" stop-color="{p['frame_outer']}"/>
     </linearGradient>
+    <radialGradient id="dust" cx="68%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="{p['dust']}" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="{p['dust']}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="boardClip">
+      <rect x="14" y="14" width="528" height="248" rx="7"/>
+    </clipPath>
   </defs>
-  <path d="{outer}" fill="url(#card)" stroke="{bdr}" stroke-width="2"/>
-  <path d="{outer}" fill="none" stroke="url(#accent)" stroke-width="2.8" stroke-dasharray="120 1560">
-    <animate attributeName="stroke-dashoffset" from="0" to="-1680" dur="{dur}" repeatCount="indefinite"/>
-  </path>
-  <rect x="3" y="30" width="4" height="30" fill="{neon1}"/>
 
-  <text x="34" y="43" fill="{neon1}" font-family="{FONT_MONO}" font-size="13" font-weight="800" letter-spacing="2.2">{escape(kicker)}</text>
-  <text x="194" y="43" fill="{neon1}" opacity=".75" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" text-anchor="end">[{proj_num}]</text>
-  {segs}
+  <!-- Sombra externa projetada na página -->
+  <rect x="7" y="9" width="548" height="270" rx="15" fill="#000000" opacity="{p['shadow_op']}"/>
 
-  {art}
+  <!-- Moldura de madeira da lousa -->
+  <rect x="3" y="3" width="550" height="270" rx="14" fill="url(#fr)" stroke="{p['corner']}" stroke-width="1.6"/>
+  <g fill="{p['corner']}" opacity=".55">
+    <circle cx="13" cy="13" r="2.2"/><circle cx="543" cy="13" r="2.2"/>
+    <circle cx="13" cy="263" r="2.2"/><circle cx="543" cy="263" r="2.2"/>
+  </g>
 
-  <text x="34" y="108" fill="{txt}" font-family="{FONT_MONO}" font-size="32" font-weight="800">{escape(title)}</text>
-  <text x="34" y="146" fill="{sub}" font-family="{FONT_SANS}" font-size="16" font-weight="500">{escape(subtitle)}</text>
+  <!-- Superfície verde-escura clássica da lousa -->
+  <rect x="13" y="13" width="530" height="250" rx="8" fill="url(#bd)" stroke="{p['corner']}" stroke-opacity=".65" stroke-width="1.4"/>
 
-{chr(10).join(tag_elems)}
+  <!-- Conteúdo recortado estritamente dentro da área interna da lousa -->
+  <g clip-path="url(#boardClip)">
+    <rect x="13" y="13" width="530" height="250" fill="url(#dust)"/>
+    <path d="M54 72 Q190 62 330 78 M80 165 Q220 155 340 170" fill="none" stroke="{p['dust']}" stroke-opacity=".04" stroke-width="14" stroke-linecap="round"/>
 
-  <path d="{chamfer_path(34, 226, 494, 32, 7)}" fill="{term_bg}" stroke="{neon1}" stroke-opacity=".35" stroke-width="1.2"/>
-  <text x="48" y="246.5" fill="{neon1}" font-family="{FONT_MONO}" font-size="12.5" font-weight="800" letter-spacing=".8">&gt; {escape(cta)}</text>
-  <text x="512" y="247" fill="{neon1}" font-family="{FONT_MONO}" font-size="14" font-weight="800" text-anchor="end">↗</text>
+    {right_art}
+
+    <text x="34" y="46" fill="{p['c_sec']}" font-family="{FONT_SCRIPT}" font-size="14.5" font-weight="700">{escape(t['kicker'])}</text>
+    <text x="34" y="94" fill="{p['txt']}" font-family="{FONT_SANS}" font-size="32" font-weight="800">{escape(t['title'])}</text>
+    <path d="M34 105 C110 107 185 103 258 106" fill="none" stroke="{p['c_main']}" stroke-width="2.2" stroke-linecap="round" opacity=".82"/>
+    <path d="M38 110 C95 111 155 109 210 111" fill="none" stroke="{p['c_sec']}" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+
+    <text x="34" y="137" fill="{p['txt']}" opacity=".95" font-family="{FONT_SANS}" font-size="15" font-weight="600">{escape(t['sub'])}</text>
+    <text x="34" y="162" fill="{p['sub']}" opacity=".90" font-family="{FONT_SANS}" font-size="12.6">{escape(t['detail'])}</text>
+
+{chr(10).join(pills)}
+
+    <text x="34" y="245" fill="{p['c_sec']}" font-family="{FONT_SANS}" font-size="13.8" font-weight="800">{escape(t['cta'])}  →</text>
+  </g>
+
+  <!-- Calha inferior (bandeja) + Gizes + Apagador em 2 camadas (feltro + madeira) -->
+  <rect x="44" y="264" width="468" height="8" rx="2.5" fill="{p['tray_top']}" stroke="{p['tray_bot']}" stroke-width="1.2"/>
+  <rect x="382" y="259.5" width="26" height="4.8" rx="2" fill="#ffffff" stroke="#94a3b8" stroke-width=".5"/>
+  <rect x="414" y="259.5" width="24" height="4.8" rx="2" fill="{p['c_main']}"/>
+  <rect x="444" y="259.5" width="22" height="4.8" rx="2" fill="{p['c_sec']}"/>
+  <rect x="474" y="258.5" width="38" height="5.8" rx="1.5" fill="#cbd5e1"/>
+  <rect x="474" y="253.5" width="38" height="5.5" rx="2" fill="#c2884e"/>
 </svg>
 '''
 
@@ -143,83 +245,15 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     for theme in ("dark", "light"):
         lt = "" if theme == "dark" else "-light"
-        c_blue = "#38bdf8" if theme == "dark" else "#0284c7"
-        c_indigo = "#818cf8" if theme == "dark" else "#6366f1"
-        c_teal = "#2dd4bf" if theme == "dark" else "#0d9488"
-        c_purple = "#a78bfa" if theme == "dark" else "#7c3aed"
-
-        # 1. ERCEMAPI (PT & EN)
         with open(os.path.join(OUT, f"ercemapi-featured-card{lt}-v4.svg"), "w", encoding="utf-8") as f:
-            f.write(
-                render_cyber_project_card(
-                    proj_num="01",
-                    kicker="PROJETO 01",
-                    title="ERCEMAPI",
-                    desc_meta="Cartão Cyber/HUD do projeto ERCEMAPI com logotipo de computador vetorial.",
-                    subtitle="Computação, educação e aprendizagem",
-                    tags=["OBI", "IA", "WEB", "ANDROID", "WINDOWS"],
-                    cta="ABRIR REPOSITÓRIO",
-                    neon1=c_blue,
-                    neon2=c_indigo,
-                    theme=theme,
-                    icon_kind="computer",
-                    dur="8s",
-                )
-            )
+            f.write(render_lousa_12a("ercemapi", theme, "pt"))
         with open(os.path.join(OUT, f"ercemapi-featured-card{lt}-v4-en.svg"), "w", encoding="utf-8") as f:
-            f.write(
-                render_cyber_project_card(
-                    proj_num="01",
-                    kicker="PROJECT 01",
-                    title="ERCEMAPI",
-                    desc_meta="Cyber/HUD card for ERCEMAPI with a vector computer logo.",
-                    subtitle="Computing, education and learning",
-                    tags=["OBI", "AI", "WEB", "ANDROID", "WINDOWS"],
-                    cta="OPEN REPOSITORY",
-                    neon1=c_blue,
-                    neon2=c_indigo,
-                    theme=theme,
-                    icon_kind="computer",
-                    dur="8s",
-                )
-            )
-
-        # 2. VISÃO QUÍMICA (PT & EN)
+            f.write(render_lousa_12a("ercemapi", theme, "en"))
         with open(os.path.join(OUT, f"visao-quimica-card{lt}-v2.svg"), "w", encoding="utf-8") as f:
-            f.write(
-                render_cyber_project_card(
-                    proj_num="02",
-                    kicker="PROJETO 02",
-                    title="Visão Química",
-                    desc_meta="Cartão Cyber/HUD animado do projeto de estudo e treino de Química.",
-                    subtitle="Estudo e treino de Química",
-                    tags=["OFFLINE", "WEB", "ANDROID", "WINDOWS"],
-                    cta="EXPLORAR REPOSITÓRIO",
-                    neon1=c_teal,
-                    neon2=c_purple,
-                    theme=theme,
-                    icon_kind="atom",
-                    dur="9s",
-                )
-            )
+            f.write(render_lousa_12a("visao-quimica", theme, "pt"))
         with open(os.path.join(OUT, f"visao-quimica-card{lt}-v2-en.svg"), "w", encoding="utf-8") as f:
-            f.write(
-                render_cyber_project_card(
-                    proj_num="02",
-                    kicker="PROJECT 02",
-                    title="Visão Química",
-                    desc_meta="Animated Cyber/HUD card for the Chemistry study and practice project.",
-                    subtitle="Chemistry study and practice",
-                    tags=["OFFLINE", "WEB", "ANDROID", "WINDOWS"],
-                    cta="EXPLORE REPOSITORY",
-                    neon1=c_teal,
-                    neon2=c_purple,
-                    theme=theme,
-                    icon_kind="atom",
-                    dur="9s",
-                )
-            )
-    print("8 cards Cyber/HUD dos projetos gerados em:", OUT)
+            f.write(render_lousa_12a("visao-quimica", theme, "en"))
+    print("8 cards Opção 12A (Lousa Escolar Verde-Escura) gerados em:", OUT)
 
 
 if __name__ == "__main__":

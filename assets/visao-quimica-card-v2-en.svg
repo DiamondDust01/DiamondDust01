@@ -1,41 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 284" role="img" aria-labelledby="title description">
   <title id="title">Visão Química</title>
-  <desc id="description">Animated Cyber/HUD card for the Chemistry study and practice project.</desc>
+  <desc id="description">Illustrated school chalkboard card for Visão Química with IUPAC element, flask and benzene ring.</desc>
   <defs>
-    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090f1d"/>
-      <stop offset="100%" stop-color="#0c2027"/>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b3a2b"/>
+      <stop offset="100%" stop-color="#132a1f"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+    <linearGradient id="fr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a9713b"/>
+      <stop offset="100%" stop-color="#8c5a2b"/>
     </linearGradient>
+    <radialGradient id="dust" cx="68%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="#e2f2e9" stop-opacity=".09"/>
+      <stop offset="100%" stop-color="#e2f2e9" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="boardClip">
+      <rect x="14" y="14" width="528" height="248" rx="7"/>
+    </clipPath>
   </defs>
-  <path d="M21,3 H557 V259 L539,277 H3 V21 Z" fill="url(#card)" stroke="#1b3b42" stroke-width="2"/>
-  <path d="M21,3 H557 V259 L539,277 H3 V21 Z" fill="none" stroke="url(#accent)" stroke-width="2.8" stroke-dasharray="120 1560">
-    <animate attributeName="stroke-dashoffset" from="0" to="-1680" dur="9s" repeatCount="indefinite"/>
-  </path>
-  <rect x="3" y="30" width="4" height="30" fill="#2dd4bf"/>
 
-  <text x="34" y="43" fill="#2dd4bf" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="800" letter-spacing="2.2">PROJECT 02</text>
-  <text x="194" y="43" fill="#2dd4bf" opacity=".75" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="end">[02]</text>
-  <rect x="208" y="35" width="7" height="5" rx="1" fill="#2dd4bf"/><rect x="218" y="35" width="7" height="5" rx="1" fill="#2dd4bf"/><rect x="228" y="35" width="7" height="5" rx="1" fill="#2dd4bf"/><rect x="238" y="35" width="7" height="5" rx="1" fill="#2dd4bf"/><rect x="248" y="35" width="7" height="5" rx="1" fill="#2dd4bf"/>
+  <!-- Sombra externa projetada na página -->
+  <rect x="7" y="9" width="548" height="270" rx="15" fill="#000000" opacity=".28"/>
 
-  <g transform="translate(426, 26)">  <path d="M10,0 H102 V72 L92,82 H0 V10 Z" fill="#08191e" stroke="#2dd4bf" stroke-opacity=".45" stroke-width="1.4"/>  <g transform="translate(51, 41)" fill="none" stroke="#2dd4bf" stroke-width="1.9" opacity=".75">    <ellipse rx="32" ry="12"/>    <ellipse rx="32" ry="12" transform="rotate(60)"/>    <ellipse rx="32" ry="12" transform="rotate(120)"/>    <circle r="4.5" fill="#a78bfa" stroke="none"/>    <circle cx="32" r="2.8" fill="#2dd4bf" stroke="none"/>  </g></g>
+  <!-- Moldura de madeira da lousa -->
+  <rect x="3" y="3" width="550" height="270" rx="14" fill="url(#fr)" stroke="#5c3818" stroke-width="1.6"/>
+  <g fill="#5c3818" opacity=".55">
+    <circle cx="13" cy="13" r="2.2"/><circle cx="543" cy="13" r="2.2"/>
+    <circle cx="13" cy="263" r="2.2"/><circle cx="543" cy="263" r="2.2"/>
+  </g>
 
-  <text x="34" y="108" fill="#f8fafc" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="32" font-weight="800">Visão Química</text>
-  <text x="34" y="146" fill="#cbd5e1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16" font-weight="500">Chemistry study and practice</text>
+  <!-- Superfície verde-escura clássica da lousa -->
+  <rect x="13" y="13" width="530" height="250" rx="8" fill="url(#bd)" stroke="#5c3818" stroke-opacity=".65" stroke-width="1.4"/>
 
-  <path d="M40,180 H115 V202 L109,208 H34 V186 Z" fill="#0e292f" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="74.5" y="198.2" fill="#2dd4bf" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">OFFLINE</text>
-  <path d="M129,180 H172 V202 L166,208 H123 V186 Z" fill="#0e292f" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="147.5" y="198.2" fill="#2dd4bf" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">WEB</text>
-  <path d="M186,180 H261 V202 L255,208 H180 V186 Z" fill="#0e292f" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="220.5" y="198.2" fill="#2dd4bf" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">ANDROID</text>
-  <path d="M275,180 H350 V202 L344,208 H269 V186 Z" fill="#0e292f" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="1.3"/>
-  <text x="309.5" y="198.2" fill="#2dd4bf" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">WINDOWS</text>
+  <!-- Conteúdo recortado estritamente dentro da área interna da lousa -->
+  <g clip-path="url(#boardClip)">
+    <rect x="13" y="13" width="530" height="250" fill="url(#dust)"/>
+    <path d="M54 72 Q190 62 330 78 M80 165 Q220 155 340 170" fill="none" stroke="#e2f2e9" stroke-opacity=".04" stroke-width="14" stroke-linecap="round"/>
 
-  <path d="M41,226 H528 V251 L521,258 H34 V233 Z" fill="#070b14" stroke="#2dd4bf" stroke-opacity=".35" stroke-width="1.2"/>
-  <text x="48" y="246.5" fill="#2dd4bf" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" font-weight="800" letter-spacing=".8">&gt; EXPLORE REPOSITORY</text>
-  <text x="512" y="247" fill="#2dd4bf" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14" font-weight="800" text-anchor="end">↗</text>
+    
+    <g transform="translate(374, 30)" opacity=".84">
+      <!-- Célula IUPAC do Carbono -->
+      <g transform="translate(0, 8)">
+        <rect x="0" y="0" width="64" height="70" rx="7" fill="#0f2319" fill-opacity=".70" stroke="#86efac" stroke-width="1.8"/>
+        <text x="7" y="14.5" fill="#86efac" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9.2" font-weight="800">6</text>
+        <text x="57" y="14.5" fill="#d9efe3" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="8" text-anchor="end">12.01</text>
+        <text x="32" y="44" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="24" font-weight="800" text-anchor="middle">C</text>
+        <text x="32" y="60.5" fill="#fde047" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">Carbon</text>
+      </g>
+
+      <!-- Frasco Erlenmeyer borbulhando (centro em x = 374 + 114 = 488, borda direita em 510) -->
+      <g transform="translate(114, 47)" stroke="#fde047" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M-9,-25 H9 M-5,-25 V-11 L-21,18 Q-24,24 -17,24 H17 Q24,24 21,18 L5,-11 V-25"/>
+        <path d="M-14,8 Q-5,4 0,8 T14,8 L19,17 Q21,21 16,21 H-16 Q-21,21 -19,17 Z" fill="#fde047" fill-opacity=".30" stroke="none"/>
+        <circle cx="-4" cy="14.5" r="2.1" fill="#86efac" stroke="none"/>
+        <circle cx="5" cy="11.5" r="1.7" fill="#f8fafc" stroke="none"/>
+        <circle cx="2" cy="-3" r="1.9" fill="#86efac" stroke="none"/>
+        <circle cx="-3" cy="-15" r="1.5" fill="#f9a8d4" stroke="none"/>
+      </g>
+
+      <!-- Anel de Benzeno + Legenda compacta contida dentro de um quadro tracejado (largura 148 -> termina em x = 522!) -->
+      <g transform="translate(0, 98)">
+        <rect x="0" y="0" width="148" height="58" rx="7" fill="#0f2319" fill-opacity=".60" stroke="#86efac" stroke-opacity=".45" stroke-dasharray="4 3"/>
+        <g transform="translate(24, 29)" stroke="#fde047" stroke-width="1.7" fill="none">
+          <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8"/>
+          <circle cx="0" cy="0" r="7.5" stroke="#86efac" stroke-dasharray="3.5 2"/>
+        </g>
+        <text x="47" y="24.5" fill="#f8fafc" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.2" font-weight="700">C₆H₆ · SMILES</text>
+        <text x="47" y="42.5" fill="#86efac" font-family="Segoe Script, 'Brush Script MT', cursive" font-size="10.8">477 questions</text>
+      </g>
+    </g>
+
+    <text x="34" y="46" fill="#86efac" font-family="Segoe Script, 'Brush Script MT', cursive" font-size="14.5" font-weight="700">PROJECT 02  ·  Science &amp; Lab Study</text>
+    <text x="34" y="94" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="32" font-weight="800">Visão Química</text>
+    <path d="M34 105 C110 107 185 103 258 106" fill="none" stroke="#fde047" stroke-width="2.2" stroke-linecap="round" opacity=".82"/>
+    <path d="M38 110 C95 111 155 109 210 111" fill="none" stroke="#86efac" stroke-width="1.2" stroke-linecap="round" opacity=".55"/>
+
+    <text x="34" y="137" fill="#f8fafc" opacity=".95" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" font-weight="600">Chemistry study and practice</text>
+    <text x="34" y="162" fill="#d9efe3" opacity=".90" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="12.6">Grade tracks, 477 questions &amp; IUPAC periodic tools</text>
+
+    <rect x="34" y="190" width="72" height="25" rx="6" fill="#0f2319" fill-opacity=".55" stroke="#fde047" stroke-opacity=".72" stroke-width="1.4"/>
+    <text x="70.0" y="206.5" fill="#fde047" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">OFFLINE</text>
+    <rect x="113" y="190" width="42" height="25" rx="6" fill="#0f2319" fill-opacity=".55" stroke="#fde047" stroke-opacity=".72" stroke-width="1.4"/>
+    <text x="134.0" y="206.5" fill="#fde047" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">WEB</text>
+    <rect x="162" y="190" width="72" height="25" rx="6" fill="#0f2319" fill-opacity=".55" stroke="#fde047" stroke-opacity=".72" stroke-width="1.4"/>
+    <text x="198.0" y="206.5" fill="#fde047" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">ANDROID</text>
+    <rect x="241" y="190" width="72" height="25" rx="6" fill="#0f2319" fill-opacity=".55" stroke="#fde047" stroke-opacity=".72" stroke-width="1.4"/>
+    <text x="277.0" y="206.5" fill="#fde047" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">WINDOWS</text>
+
+    <text x="34" y="245" fill="#86efac" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.8" font-weight="800">Explore repository  →</text>
+  </g>
+
+  <!-- Calha inferior (bandeja) + Gizes + Apagador em 2 camadas (feltro + madeira) -->
+  <rect x="44" y="264" width="468" height="8" rx="2.5" fill="#9b6634" stroke="#69411c" stroke-width="1.2"/>
+  <rect x="382" y="259.5" width="26" height="4.8" rx="2" fill="#ffffff" stroke="#94a3b8" stroke-width=".5"/>
+  <rect x="414" y="259.5" width="24" height="4.8" rx="2" fill="#fde047"/>
+  <rect x="444" y="259.5" width="22" height="4.8" rx="2" fill="#86efac"/>
+  <rect x="474" y="258.5" width="38" height="5.8" rx="1.5" fill="#cbd5e1"/>
+  <rect x="474" y="253.5" width="38" height="5.5" rx="2" fill="#c2884e"/>
 </svg>
