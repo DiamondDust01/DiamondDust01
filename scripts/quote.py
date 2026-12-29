@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Escolhe a frase do dia (rotação diária) e gera os cards SVG (PT/EN, tema escuro/claro).
-
-As frases em português são traduções livres das originais."""
-import datetime, os, textwrap, random
+# -*- coding: utf-8 -*-
+"""Escolhe a frase do dia (rotação diária) e gera os cards SVG (PT/EN, tema escuro/claro)
+em formato de folha reta destacada da mola/espiral de um caderno."""
+import datetime, math, os, textwrap
 from html import escape
 
 OUT = os.environ.get("OUT_DIR", "assets")
@@ -107,65 +107,89 @@ LANGS = {
     "en": dict(idx=0, label="QUOTE OF THE DAY", suffix="-en"),
 }
 THEMES = {
-    "dark": dict(bg1="#ffffff", bg2="#f8fbff", stroke="#9eafbf", label="#165a91", text="#24292f", muted="#57606a", rule="#d6e5f4", shadow=".18"),
-    "light": dict(bg1="#ffffff", bg2="#fcfdff", stroke="#cbd5e1", label="#0969da", text="#24292f", muted="#57606a", rule="#dbeafe", shadow=".12"),
+    "dark": dict(bg1="#ffffff", bg2="#f6faff", stroke="#94a3b8", label="#165a91", text="#1f2328", muted="#57606a", rule="#d6e5f4", margin="#f43f5e", shadow=".26"),
+    "light": dict(bg1="#ffffff", bg2="#fcfdff", stroke="#cbd5e1", label="#0969da", text="#1f2328", muted="#57606a", rule="#dbeafe", margin="#fb7185", shadow=".11"),
 }
 FONT = "Segoe Script, Brush Script MT, cursive"
 
-def torn_outline(width, height):
-    rng = random.Random(width * 1000 + height)
-    points = [(14, 13)]
-    x = 14
-    while x < width - 50:
-        x = min(width - 14, x + rng.randint(24, 39))
-        points.append((x, 13 + rng.randint(-5, 5)))
-    points[-1] = (width - 14, 13)
 
-    y = 13
-    while y < height - 23:
-        y = min(height - 12, y + rng.randint(12, 19))
-        points.append((width - 14 + rng.randint(-4, 4), y))
+def spiral_sheet_outline(width: int, height: int) -> str:
+    """Folha 100% reta em cima, na direita e embaixo, com perfurações de espiral/mola na lateral esquerda."""
+    x_left = 14.0
+    x_right = float(width - 10)
+    y_top = 8.0
+    y_bot = float(height - 10)
 
-    x = width - 14
-    while x > 40:
-        x = max(14, x - rng.randint(24, 39))
-        points.append((x, height - 12 + rng.randint(-5, 5)))
-    points.append((14, height - 12))
+    cx = 28.0       # Centro dos furos da espiral
+    r = 5.4         # Raio de cada furo redondo
+    half_slot = 2.6 # Meia-abertura do rasgo onde a folha saiu da mola
+    dx = math.sqrt(r * r - half_slot * half_slot)
+    x_arc = cx - dx # Ponto exato onde o rasgo encontra a circunferência do furo
 
-    y = height - 12
-    while y > 24:
-        y = max(13, y - rng.randint(12, 19))
-        points.append((14 + rng.randint(-4, 4), y))
+    pitch = 22.0
+    usable_h = y_bot - y_top
+    n_holes = max(4, int((usable_h - 16) // pitch) + 1)
+    span = (n_holes - 1) * pitch
+    y_first = y_top + (usable_h - span) / 2.0
 
-    return "M" + " ".join(
-        f"{x} {y}" if i == 0 else f"L{x} {y}"
-        for i, (x, y) in enumerate(points)
-    ) + "Z"
+    # Traçado sentido horário: topo reto -> direita reta -> base reta -> esquerda de baixo para cima com perfurações
+    cmds = [
+        f"M {x_left:.1f} {y_top:.1f}",
+        f"H {x_right:.1f}",
+        f"V {y_bot:.1f}",
+        f"H {x_left:.1f}",
+    ]
 
-def render(text, author, label, t):
-    lines = textwrap.wrap(text, 60)
-    W, top, lh = 900, 66, 25
-    H = top + lh * len(lines) + 46
-    outline = torn_outline(W, H)
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title description">',
-           f'  <title id="title">{escape(label)}</title>',
-           f'  <desc id="description">{escape(text)} — {escape(author)}</desc>',
-           f'  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>'
-           f'<pattern id="rules" width="{W}" height="{lh}" patternUnits="userSpaceOnUse" patternTransform="translate(0 30.5)"><path d="M0 24.5H{W}" stroke="{t["rule"]}" stroke-width="1"/></pattern>'
-           f'<clipPath id="paper-clip" clipPathUnits="userSpaceOnUse"><path d="{outline}"/></clipPath>'
-           '</defs>',
-           f'  <path d="{outline}" transform="translate(0 3)" fill="#000" opacity="{t["shadow"]}"/>',
-           f'  <path d="{outline}" fill="url(#bg)"/>',
-           f'  <rect width="{W}" height="{H}" fill="url(#rules)" clip-path="url(#paper-clip)"/>',
-           f'  <path d="{outline}" fill="none" stroke="{t["stroke"]}" stroke-width="2" stroke-linejoin="round"/>',
-           f'  <text x="48" y="38" fill="{t["label"]}" font-family="{FONT}" font-size="14" font-weight="600" letter-spacing=".5">{escape(label)}</text>']
+    for i in range(n_holes - 1, -1, -1):
+        cy = y_first + i * pitch
+        y_low = cy + half_slot
+        y_high = cy - half_slot
+        # Sobe pela borda esquerda reta até a entrada inferior do furo, contorna o furo circular e volta à borda esquerda
+        cmds.append(f"V {y_low + 0.8:.2f}")
+        cmds.append(f"L {x_arc:.2f} {y_low:.2f}")
+        cmds.append(f"A {r:.2f} {r:.2f} 0 1 0 {x_arc:.2f} {y_high:.2f}")
+        cmds.append(f"L {x_left:.1f} {y_high - 0.8:.2f}")
+
+    cmds.append(f"V {y_top:.1f}")
+    cmds.append("Z")
+    return " ".join(cmds)
+
+
+def render(text: str, author: str, label: str, t: dict) -> str:
+    lines = textwrap.wrap(text, 58)
+    W, top, lh = 900, 64, 25
+    H = max(154, top + lh * len(lines) + 46)
+    outline = spiral_sheet_outline(W, H)
+    y_top, y_bot = 8, H - 10
+
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="title description">',
+        f'  <title id="title">{escape(label)}</title>',
+        f'  <desc id="description">{escape(text)} — {escape(author)}</desc>',
+        f'  <defs>',
+        f'    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg1"]}"/><stop offset="1" stop-color="{t["bg2"]}"/></linearGradient>',
+        f'    <pattern id="rules" width="{W}" height="{lh}" patternUnits="userSpaceOnUse" patternTransform="translate(0 28.5)"><path d="M0 24.5H{W}" stroke="{t["rule"]}" stroke-width="1"/></pattern>',
+        f'    <clipPath id="paper-clip" clipPathUnits="userSpaceOnUse"><path d="{outline}"/></clipPath>',
+        f'  </defs>',
+        f'  <path d="{outline}" transform="translate(2 3.5)" fill="#000" opacity="{t["shadow"]}"/>',
+        f'  <path d="{outline}" fill="url(#bg)"/>',
+        f'  <g clip-path="url(#paper-clip)">',
+        f'    <rect width="{W}" height="{H}" fill="url(#rules)"/>',
+        f'    <line x1="54" y1="{y_top}" x2="54" y2="{y_bot}" stroke="{t["margin"]}" stroke-width="1.2" opacity=".38"/>',
+        f'  </g>',
+        f'  <path d="{outline}" fill="none" stroke="{t["stroke"]}" stroke-width="1.6" stroke-linejoin="round"/>',
+        f'  <text x="70" y="36" fill="{t["label"]}" font-family="{FONT}" font-size="14" font-weight="600" letter-spacing=".5">{escape(label)}</text>',
+    ]
     for i, ln in enumerate(lines):
         pre = "“" if i == 0 else ""
         post = "”" if i == len(lines) - 1 else ""
-        out.append(f'  <text x="48" y="{top + 8 + i*lh}" fill="{t["text"]}" font-family="{FONT}" font-size="18">{pre}{escape(ln)}{post}</text>')
-    out.append(f'  <text x="{W-32}" y="{H-22}" fill="{t["muted"]}" font-family="{FONT}" font-size="15" text-anchor="end">— {escape(author)}</text>')
-    out.append('</svg>\n')
+        out.append(
+            f'  <text x="70" y="{top + 6 + i * lh}" fill="{t["text"]}" font-family="{FONT}" font-size="18">{pre}{escape(ln)}{post}</text>'
+        )
+    out.append(f'  <text x="{W - 34}" y="{H - 24}" fill="{t["muted"]}" font-family="{FONT}" font-size="15" text-anchor="end">— {escape(author)}</text>')
+    out.append("</svg>\n")
     return "\n".join(out)
+
 
 def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
@@ -176,6 +200,7 @@ def main():
             with open(os.path.join(OUT, f"quote-{name}{L['suffix']}.svg"), "w", encoding="utf-8") as f:
                 f.write(render(q[L["idx"]], q[2], L["label"], t))
     print(today, "->", q[0], "-", q[2])
+
 
 if __name__ == "__main__":
     main()

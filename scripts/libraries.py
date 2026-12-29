@@ -117,7 +117,7 @@ def render_puzzle_v1(theme: str, lang: str) -> str:
     grads = []
     pieces = []
     pw = 146
-    x0 = 22
+    x0 = 4
     y0, y1 = 38, 104
     ym = (y0 + y1) / 2
 
@@ -171,11 +171,11 @@ def render_puzzle_v1(theme: str, lang: str) -> str:
         )
 
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 114" role="img" aria-labelledby="title description">\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 114" role="img" aria-labelledby="title description">\n'
         f'  <title id="title">{escape(title_tag)}</title>\n'
         f'  <desc id="description">{escape(desc_tag)}</desc>\n'
         f'  <defs>{"".join(grads)}</defs>\n'
-        f'  <text x="460" y="21" fill="{sub_col}" font-family="{FONT_SANS}" font-size="13.5" font-style="italic" text-anchor="middle">{escape(subtitle)}</text>\n'
+        f'  <text x="442" y="21" fill="{sub_col}" font-family="{FONT_SANS}" font-size="13.5" font-style="italic" text-anchor="middle">{escape(subtitle)}</text>\n'
         + "".join(pieces)
         + "</svg>\n"
     )
