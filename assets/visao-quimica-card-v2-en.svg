@@ -55,7 +55,7 @@
         <circle cx="-4" cy="14.5" r="2.1" fill="#86efac" stroke="none"/>
         <circle cx="5" cy="11.5" r="1.7" fill="#f8fafc" stroke="none"/>
         <circle cx="2" cy="-3" r="1.9" fill="#86efac" stroke="none"/>
-        <circle cx="-3" cy="-15" r="1.5" fill="#f9a8d4" stroke="none"/>
+        <circle cx="-3" cy="-15" r="1.5" fill="#86efac" stroke="none"/>
       </g>
 
       <!-- Anel de Benzeno + Legenda compacta contida dentro de um quadro tracejado (largura 148 -> termina em x = 522!) -->

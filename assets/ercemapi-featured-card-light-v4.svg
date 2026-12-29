@@ -52,8 +52,8 @@
         <circle cx="-27" cy="8" r="9" fill="#0f2319"/>
         <text x="-27" y="11.5" fill="#f8fafc" stroke="none" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" text-anchor="middle">u</text>
 
-        <circle cx="27" cy="8" r="9" fill="#0f2319" stroke="#f9a8d4"/>
-        <text x="27" y="11.5" fill="#f9a8d4" stroke="none" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" text-anchor="middle">v</text>
+        <circle cx="27" cy="8" r="9" fill="#0f2319" stroke="#f87171"/>
+        <text x="27" y="11.5" fill="#f87171" stroke="none" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="700" text-anchor="middle">v</text>
 
         <circle cx="-10" cy="37" r="7" fill="#0f2319"/>
         <circle cx="10" cy="37" r="7" fill="#0f2319" stroke="#fde047"/>
@@ -92,6 +92,7 @@
 
   <!-- Calha inferior (bandeja) + Gizes + Apagador em 2 camadas (feltro + madeira) -->
   <rect x="44" y="264" width="468" height="8" rx="2.5" fill="#9b6634" stroke="#69411c" stroke-width="1.2"/>
+  <rect x="352" y="259.5" width="24" height="4.8" rx="2" fill="#f87171"/>
   <rect x="382" y="259.5" width="26" height="4.8" rx="2" fill="#ffffff" stroke="#94a3b8" stroke-width=".5"/>
   <rect x="414" y="259.5" width="24" height="4.8" rx="2" fill="#93c5fd"/>
   <rect x="444" y="259.5" width="22" height="4.8" rx="2" fill="#fde047"/>

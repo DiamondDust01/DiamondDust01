@@ -82,7 +82,7 @@ def palette_12a(proj: str, theme: str) -> dict:
         sub="#d9efe3",
         c_main="#93c5fd" if is_erc else "#fde047",
         c_sec="#fde047" if is_erc else "#86efac",
-        c_tert="#f9a8d4",
+        c_tert="#f87171" if is_erc else "#86efac",
         tag_bg="#0f2319",
         shadow_op=".28" if is_dark else ".18",
     )
@@ -176,6 +176,8 @@ def render_lousa_12a(proj: str, theme: str, lang: str) -> str:
 
     right_art = chalk_illustration_ercemapi(p, t) if proj == "ercemapi" else chalk_illustration_quimica(p, t)
 
+    red_chalk = '<rect x="352" y="259.5" width="24" height="4.8" rx="2" fill="#f87171"/>\n  ' if proj == "ercemapi" else ""
+
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 284" role="img" aria-labelledby="title description">
   <title id="title">{escape(t['title'])}</title>
   <desc id="description">{escape(t['desc_meta'])}</desc>
@@ -232,7 +234,7 @@ def render_lousa_12a(proj: str, theme: str, lang: str) -> str:
 
   <!-- Calha inferior (bandeja) + Gizes + Apagador em 2 camadas (feltro + madeira) -->
   <rect x="44" y="264" width="468" height="8" rx="2.5" fill="{p['tray_top']}" stroke="{p['tray_bot']}" stroke-width="1.2"/>
-  <rect x="382" y="259.5" width="26" height="4.8" rx="2" fill="#ffffff" stroke="#94a3b8" stroke-width=".5"/>
+  {red_chalk}<rect x="382" y="259.5" width="26" height="4.8" rx="2" fill="#ffffff" stroke="#94a3b8" stroke-width=".5"/>
   <rect x="414" y="259.5" width="24" height="4.8" rx="2" fill="{p['c_main']}"/>
   <rect x="444" y="259.5" width="22" height="4.8" rx="2" fill="{p['c_sec']}"/>
   <rect x="474" y="258.5" width="38" height="5.8" rx="1.5" fill="#cbd5e1"/>
