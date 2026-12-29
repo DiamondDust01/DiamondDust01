@@ -39,22 +39,14 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-en.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" />
-    <img width="61.5%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" alt="Tablet showing code examples in nine languages" />
-  </picture><img width="2.5%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=stack-pencil-programming-v1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=stack-pencil-programming-v1" />
-    <img width="35.5%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=stack-pencil-programming-v1" alt="Hand-drawn programming and tool symbols, development in cursive, and a premium colored pencil engraved with a programming phrase" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-en.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" /><img width="60%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/tablet-light-en.svg" alt="Tablet showing code examples in nine languages" /></picture><img width="3%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=stack-pencil-programming-v1" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=stack-pencil-programming-v1" /><img width="34%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=stack-pencil-programming-v1" alt="Hand-drawn programming and tool symbols, development in cursive, and a premium colored pencil engraved with a programming phrase" /></picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-dark-en.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-light-en.svg" />
-    <img width="99.5%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-light-en.svg" alt="Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter and Matplotlib shown as interlocking puzzle pieces with round tabs" />
+    <img width="98%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-light-en.svg" alt="Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter and Matplotlib shown as interlocking puzzle pieces with round tabs" />
   </picture>
 </p>
 
@@ -69,7 +61,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DiamondDust01/ercemapi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/ercemapi-featured-card-v4-en.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/ercemapi-featured-card-light-v4-en.svg" /><img width="49%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/ercemapi-featured-card-light-v4-en.svg" alt="ERCEMAPI card in light theme" /></picture></a><img width="1.5%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-gap.svg" alt="" /><a href="https://github.com/DiamondDust01/visao-quimica"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/visao-quimica-card-v2-en.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/visao-quimica-card-light-v2-en.svg" /><img width="49%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/visao-quimica-card-light-v2-en.svg" alt="Visão Química card in light theme" /></picture></a>
+  <a href="https://github.com/DiamondDust01/ercemapi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/ercemapi-featured-card-v4-en.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/ercemapi-featured-card-light-v4-en.svg" /><img width="49%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/ercemapi-featured-card-light-v4-en.svg" alt="ERCEMAPI card in light theme" /></picture></a>
+  <a href="https://github.com/DiamondDust01/visao-quimica"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/visao-quimica-card-v2-en.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/visao-quimica-card-light-v2-en.svg" /><img width="49%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/visao-quimica-card-light-v2-en.svg" alt="Visão Química card in light theme" /></picture></a>
 </p>
 
 <p align="center">
@@ -77,7 +70,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-en.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-light-en.svg" />
-      <img width="99.5%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-light-en.svg" alt="Defeat a God game card" />
+      <img width="99%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/derrote-um-deus-card-light-en.svg" alt="Defeat a God game card" />
     </picture>
   </a>
 </p>
