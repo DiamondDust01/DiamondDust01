@@ -37,9 +37,12 @@
     <img width="33%" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/technology-drawing-sheet.svg?v=stack-pencil-programming-v1" alt="Folha de desenho com simbolo de Python, development em caligrafia e lapis de cor premium gravado com frase sobre programacao" />
   </picture>
 </p>
-<p align="center"><em>Bibliotecas para análise de dados, machine learning e visualização.</em></p>
 <p align="center">
-<img width="80%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle.svg?v=library-puzzle-v3" alt="Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter e Matplotlib em peças de quebra-cabeça com encaixes circulares" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-light.svg" />
+    <img width="97%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-light.svg" alt="Bibliotecas para análise de dados, machine learning e visualização: Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter e Matplotlib" />
+  </picture>
 </p>
 
 ## 🚀 Projetos em destaque
