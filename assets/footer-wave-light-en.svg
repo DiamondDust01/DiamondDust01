@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="106" viewBox="0 0 854 106" role="img" aria-label="Wave footer — Views: 403">
+  <title>Wave footer — Views: 403</title>
+  <defs>
+    <linearGradient id="footerWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="cyberBadgeShadow" x="-12%" y="-20%" width="124%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#060913" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <g transform="rotate(180 427.0 53.0)">
+    <path d="M0 0L 0 50Q 213.5 72 427 38T 854 58L 854 0 Z" fill="url(#footerWaveGrad)" opacity="0.4">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1" calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="0s" values="M0 0L 0 50Q 213.5 72 427 38T 854 58L 854 0 Z;M0 0L 0 58Q 213.5 66 427 44T 854 32L 854 0 Z;M0 0L 0 68Q 213.5 48 427 66T 854 32L 854 0 Z;M0 0L 0 50Q 213.5 72 427 38T 854 58L 854 0 Z"/>
+    </path>
+    <path d="M0 0L 0 58Q 213.5 51 427 40T 854 56L 854 0 Z" fill="url(#footerWaveGrad)" opacity="0.4">
+      <animate attributeName="d" dur="20s" repeatCount="indefinite"
+        keyTimes="0;0.333;0.667;1" calcMode="spline"
+        keySplines="0.2 0 0.2 1;0.2 0 0.2 1;0.2 0 0.2 1"
+        begin="-10s" values="M0 0L 0 52Q 213.5 84 427 52T 854 62L 854 0 Z;M0 0L 0 62Q 213.5 52 427 26T 854 44L 854 0 Z;M0 0L 0 54Q 213.5 50 427 54T 854 68L 854 0 Z;M0 0L 0 52Q 213.5 84 427 52T 854 62L 854 0 Z"/>
+    </path>
+  </g>
+
+  <g transform="translate(726, 66)" filter="url(#cyberBadgeShadow)">
+    <path d="M8,1 H113 V21 L105,29 H1 V9 Z" fill="#f8fafc"/>
+    <path d="M64,1 H113 V21 L105,29 H64 Z" fill="#7c3aed"/>
+    <line x1="64" y1="1.5" x2="64" y2="28.5" stroke="#5b21b6" stroke-opacity="0.7" stroke-width="1"/>
+    <path d="M8,1 H113 V21 L105,29 H1 V9 Z" fill="none" stroke="#5b21b6" stroke-opacity="0.92" stroke-width="1.5"/>
+    <rect x="1.5" y="7" width="3.5" height="16" fill="#7c3aed" opacity="0.92"/>
+    <text x="34.0" y="19" fill="#334155" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".8" text-anchor="middle">VIEWS</text>
+    <text x="88.0" y="19" fill="#ffffff" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="800" letter-spacing=".5" text-anchor="middle">403</text>
+  </g>
+</svg>

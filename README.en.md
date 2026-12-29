@@ -113,12 +113,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-views-dark-en.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-views-light-en.svg" />
-    <img height="30" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-views-light-en.svg" alt="Profile views" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/footer-wave-dark-en.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/footer-wave-light-en.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/footer-wave-light-en.svg" alt="Wave footer with profile views" />
   </picture>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F172A&height=100&section=footer&animation=fadeIn" alt="" />
 </p>
