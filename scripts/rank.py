@@ -2,6 +2,7 @@
 """Calcula o rank do perfil (mesma fórmula do github-readme-stats) e grava assets/rank.json
 no formato do shields.io endpoint."""
 import datetime, json, os, sys, urllib.request
+from badges import generate_dynamic_badges
 
 USER = os.environ.get("GH_USER", "DiamondDust01")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -119,16 +120,27 @@ def rank(s):
     levels = ["S", "A+", "A", "A-", "B+", "B", "B-", "C+", "C"]
     return levels[next(i for i, t in enumerate(thresholds) if percentile <= t)], percentile
 
+def public_repos_count():
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "rank-badge"}
+    if TOKEN:
+        headers["Authorization"] = f"Bearer {TOKEN}"
+    req = urllib.request.Request(f"https://api.github.com/users/{USER}", headers=headers)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r).get("public_repos", 0)
+
 def main():
     if not TOKEN:
         sys.exit("GITHUB_TOKEN ausente")
     s = stats()
     level, pct = rank(s)
-    os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
+    pub_repos = public_repos_count()
+    out_dir = os.path.dirname(OUT) or "assets"
+    os.makedirs(out_dir, exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"schemaVersion": 1, "label": "RANK", "message": level, "color": "7C3AED"}, f)
         f.write("\n")
-    print(s, level, round(pct, 1))
+    generate_dynamic_badges(rank_level=level, public_repos=pub_repos, out_dir=out_dir)
+    print(s, level, round(pct, 1), "public_repos=", pub_repos)
 
 if __name__ == "__main__":
     main()

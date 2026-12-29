@@ -28,6 +28,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/top-langs-dark.svg assets/top-langs-light.svg assets/top-langs-dark-en.svg assets/top-langs-light-en.svg assets/rank.json assets/quote-dark.svg assets/quote-light.svg assets/quote-dark-en.svg assets/quote-light-en.svg
+          git add assets/top-langs-dark.svg assets/top-langs-light.svg assets/top-langs-dark-en.svg assets/top-langs-light-en.svg assets/rank.json assets/badge-rank-dark.svg assets/badge-rank-light.svg assets/badge-repos-dark.svg assets/badge-repos-light.svg assets/badge-repos-dark-en.svg assets/badge-repos-light-en.svg assets/quote-dark.svg assets/quote-light.svg assets/quote-dark-en.svg assets/quote-light-en.svg
           git diff --cached --quiet || git commit -m "chore: update top languages cards"
           git push

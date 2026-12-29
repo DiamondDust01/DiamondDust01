@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-pt-outline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-pt-outline-light.svg" /><img height="28" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/lang-pt-outline-light.svg" alt="Português" /></picture></a>
+<a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-lang-pt-inactive-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-lang-pt-inactive-light.svg" /><img height="30" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-lang-pt-inactive-light.svg" alt="Português" /></picture></a>
 &nbsp;
-[![English](https://img.shields.io/badge/ENGLISH-2563EB?style=for-the-badge)](README.en.md)
+<a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-lang-en-active-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-lang-en-active-light.svg" /><img height="30" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-lang-en-active-light.svg" alt="English (Active)" /></picture></a>
 
 <br>
 
@@ -16,9 +16,9 @@
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-DiamondDust01-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DiamondDust01)
+<a href="https://github.com/DiamondDust01"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-github-light.svg" /><img height="30" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-github-light.svg" alt="GitHub: DiamondDust01" /></picture></a>
 &nbsp;
-[![Data Science](https://img.shields.io/badge/FOCUS-DATA%20SCIENCE-2563EB?style=for-the-badge)](https://github.com/DiamondDust01)
+<a href="https://github.com/DiamondDust01"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-focus-dark-en.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-focus-light-en.svg" /><img height="30" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-focus-light-en.svg" alt="Focus: Data Science" /></picture></a>
 
 </div>
 
@@ -76,9 +76,9 @@
 <div align="center">
 
 <p>
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FDiamondDust01%2FDiamondDust01%2Fmain%2Fassets%2Frank.json&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub rank" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-rank-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-rank-light.svg" /><img height="30" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-rank-light.svg" alt="GitHub rank" /></picture>
   &nbsp;
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDiamondDust01&amp;query=%24.public_repos&amp;label=PUBLIC%20REPOSITORIES&amp;color=2563EB&amp;style=for-the-badge" alt="Dynamic count of public GitHub repositories" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-repos-dark-en.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-repos-light-en.svg" /><img height="30" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-repos-light-en.svg" alt="Dynamic count of public GitHub repositories" /></picture>
 </p>
 
 <p>
@@ -102,9 +102,9 @@
 <p align="center">
   <em>Every project is one more step in the journey of turning curiosity into knowledge. Thanks for making it this far!</em><br><br>
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=8B5CF6&label=VIEWS&labelColor=111827" />
-  <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=6D28D9&label=VIEWS&labelColor=57606A" />
-  <img align="middle" src="https://komarev.com/ghpvc/?username=DiamondDust01&style=for-the-badge&color=6D28D9&label=VIEWS&labelColor=57606A" alt="Views in light theme" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-views-dark-en.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-views-light-en.svg" />
+  <img height="30" align="middle" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/badge-views-light-en.svg" alt="Profile views" />
 </picture><br><br>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:2563EB,100:0F172A&height=100&section=footer&animation=fadeIn" alt="" />
 </p>

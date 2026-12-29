@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="30" viewBox="0 0 139 30" role="img" aria-label="English (Active)">
+  <title>English (Active)</title>
+  <path d="M8,1 H138 V21 L130,29 H1 V9 Z" fill="#f8fafc" stroke="#38bdf8" stroke-opacity=".88" stroke-width="1.5"/>
+  <rect x="1" y="7" width="3.5" height="16" fill="#38bdf8" opacity=".88"/>
+  <path d="M64,1 H138 V21 L130,29 H64 Z" fill="#38bdf8"/>
+  <text x="34.0" y="19" fill="#334155" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".8" text-anchor="middle">EN-US</text>
+  <text x="100.5" y="19" fill="#090d16" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="800" letter-spacing=".5" text-anchor="middle">ACTIVE</text>
+</svg>
