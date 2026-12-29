@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title description">
+  <title id="title">Diego de Carvalho</title>
+  <desc id="description">Cyber/HUD banner with animated blue and purple waves and an orbital full moon.</desc>
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'CyberHero';
+        font-style: normal;
+        font-weight: 800;
+        src: url("data:font/woff2;base64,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") format("woff2");
+      }
+      .hero-name {
+        font-family: 'CyberHero', Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace;
+        font-weight: 800;
+        font-size: 40px;
+        letter-spacing: 4px;
+      }
+    </style>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b17"/>
+      <stop offset="100%" stop-color="#141136"/>
+    </linearGradient>
+    <linearGradient id="blueWave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="purpleWave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="perimeter" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </radialGradient>
+    <pattern id="cyberGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1e293b" stroke-width="0.8" opacity=".42"/>
+    </pattern>
+    <clipPath id="boxClip">
+      <path d="M25,4 H1196 V255 L1175,276 H4 V25 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fundo chanfrado + Grade Cyber -->
+  <path d="M25,3 H1197 V255 L1175,277 H3 V25 Z" fill="url(#background)" stroke="#1e2d45" stroke-width="2"/>
+  <g clip-path="url(#boxClip)">
+    <rect width="1200" height="280" fill="url(#cyberGrid)"/>
+
+    <!-- Lua + Anel Orbital HUD Animado -->
+    <circle cx="1055" cy="68" r="54" fill="#38bdf8" opacity=".14">
+      <animate attributeName="r" values="50;57;50" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".09;.20;.09" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1055" cy="68" r="47" fill="none" stroke="#38bdf8" stroke-opacity=".55" stroke-width="1.4" stroke-dasharray="18 8 5 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 1055 68" to="360 1055 68" dur="26s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="7s" repeatCount="indefinite"/>
+      <circle cx="1055" cy="68" r="35" fill="url(#moon)" stroke="none" stroke-opacity=".35" stroke-width="1.2"/>
+      <g fill="#94a3b8" opacity=".38">
+        <circle cx="1043" cy="58" r="4.8"/>
+        <circle cx="1064" cy="53" r="3.3"/>
+        <circle cx="1066" cy="76" r="5.8"/>
+        <circle cx="1048" cy="81" r="2.8"/>
+      </g>
+    </g>
+
+    
+
+    <!-- Maré Roxa com Crista Neon Animada -->
+    <path fill="url(#purpleWave)" fill-opacity=".48" stroke="#c084fc" stroke-opacity=".75" stroke-width="2" d="M-10 182 C150 122 300 232 450 180 S750 122 900 180 S1050 234 1210 172 V290 H-10 Z">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite" values="M-10 182 C150 122 300 232 450 180 S750 122 900 180 S1050 234 1210 172 V290 H-10 Z;M-10 166 C150 224 300 112 450 164 S750 234 900 164 S1050 116 1210 182 V290 H-10 Z;M-10 182 C150 122 300 232 450 180 S750 122 900 180 S1050 234 1210 172 V290 H-10 Z"/>
+    </path>
+
+    <!-- Maré Azul com Crista Ciano Neon Animada -->
+    <path fill="url(#blueWave)" fill-opacity=".64" stroke="#38bdf8" stroke-opacity=".9" stroke-width="2.2" d="M-10 212 C150 156 300 252 450 210 S750 160 900 210 S1050 246 1210 202 V290 H-10 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M-10 212 C150 156 300 252 450 210 S750 160 900 210 S1050 246 1210 202 V290 H-10 Z;M-10 198 C150 256 300 154 450 196 S750 252 900 196 S1050 156 1210 216 V290 H-10 Z;M-10 212 C150 156 300 252 450 210 S750 160 900 210 S1050 246 1210 202 V290 H-10 Z"/>
+    </path>
+  </g>
+
+  <!-- Cantoneiras HUD & Barra Lateral -->
+  <rect x="3" y="42" width="4.5" height="44" fill="#38bdf8"/>
+  <path d="M3,44 V25 L25,3 H56" fill="none" stroke="#38bdf8" stroke-width="2.6"/>
+  <path d="M1197,236 V255 L1175,277 H1144" fill="none" stroke="#a855f7" stroke-width="2.6"/>
+
+  <!-- Feixe Laser Animado na Borda Chanfrada -->
+  <path d="M25,3 H1197 V255 L1175,277 H3 V25 Z" fill="none" stroke="url(#perimeter)" stroke-width="2.8" stroke-dasharray="170 2760">
+    <animate attributeName="stroke-dashoffset" from="0" to="-2930" dur="10s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Nome em Orbitron Bold & Subtítulo Limpo Sem Caixa -->
+  <text x="600" y="105" fill="#f8fafc" text-anchor="middle" class="hero-name">DIEGO DE CARVALHO</text>
+  <text x="600" y="143" fill="#cbd5e1" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14.5" font-weight="700" text-anchor="middle" letter-spacing="2.8">DATA SCIENCE<tspan fill="#38bdf8">  ·  </tspan>MACHINE LEARNING<tspan fill="#38bdf8">  ·  </tspan>ANALYTICS</text>
+</svg>

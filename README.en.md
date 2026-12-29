@@ -6,7 +6,11 @@
 
 <br>
 
-<img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon-en.svg" alt="Header for Diego de Carvalho with blue and purple waves and a full moon" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon-cyber-dark-en.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon-cyber-light-en.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon-cyber-light-en.svg" alt="Cyber header for Diego de Carvalho with blue and purple waves and an orbital full moon" />
+</picture>
 
 <br>
 
@@ -47,9 +51,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-dark-en.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-light-en.svg" />
-    <img width="97%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-light-en.svg" alt="Libraries for data analysis, machine learning and visualization: Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter and Matplotlib" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-dark-en.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-light-en.svg" />
+    <img width="96%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-light-en.svg" alt="Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter and Matplotlib shown as interlocking puzzle pieces with round tabs" />
   </picture>
 </p>
 

@@ -6,7 +6,11 @@
 
 <br>
 
-<img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon.svg" alt="Cabeçalho de Diego de Carvalho com ondas azuis e roxas e lua cheia" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon-cyber-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon-cyber-light.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/profile-moon-cyber-light.svg" alt="Cabeçalho Cyber de Diego de Carvalho com ondas azuis e roxas e lua cheia orbital" />
+</picture>
 
 <br>
 
@@ -45,9 +49,9 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-light.svg" />
-    <img width="97%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/libraries-cyber-light.svg" alt="Bibliotecas para análise de dados, machine learning e visualização: Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter e Matplotlib" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-light.svg" />
+    <img width="96%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/library-puzzle-v2-light.svg" alt="Pandas, NumPy, Scikit-learn, TensorFlow, Jupyter e Matplotlib em peças de quebra-cabeça com encaixes circulares" />
   </picture>
 </p>
 
