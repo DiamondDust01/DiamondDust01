@@ -24,7 +24,13 @@
 
 <br>
 
-## 💻 Technologies
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-tech-dark-en.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-tech-light-en.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-tech-light-en.svg" alt="Technologies" />
+  </picture>
+</p>
 
 <p align="center">
 <picture>
@@ -47,7 +53,13 @@
   </picture>
 </p>
 
-## 🚀 Featured projects
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-projects-dark-en.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-projects-light-en.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-projects-light-en.svg" alt="Featured projects" />
+  </picture>
+</p>
 
 <div align="center">
   <a href="https://github.com/DiamondDust01/ercemapi">
@@ -74,7 +86,13 @@
   </a>
 </div>
 
-## 📈 My GitHub
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-github-dark-en.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-github-light-en.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/section-github-light-en.svg" alt="My GitHub" />
+  </picture>
+</p>
 
 <div align="center">
 
@@ -88,7 +106,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/top-langs-dark-en.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/top-langs-light-en.svg" />
-    <img height="170" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/top-langs-light-en.svg" alt="Most used languages" />
+    <img height="215" src="https://raw.githubusercontent.com/DiamondDust01/DiamondDust01/main/assets/top-langs-light-en.svg" alt="Most used languages" />
   </picture>
 </p>
 

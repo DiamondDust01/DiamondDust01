@@ -1,39 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-labelledby="title description">
   <title id="title">ERCEMAPI</title>
-  <desc id="description">Cartao ERCEMAPI com logotipo de computador em estilo vetorial.</desc>
+  <desc id="description">Cartão Cyber/HUD do projeto ERCEMAPI com logotipo de computador vetorial.</desc>
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0969da"/>
-      <stop offset="100%" stop-color="#6d5bd0"/>
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="556" height="276" rx="20" fill="url(#card)" stroke="#d0d7de" stroke-width="2"/>
-  <rect x="3" y="3" width="554" height="274" rx="19" fill="none" stroke="url(#accent)" stroke-width="3" stroke-dasharray="110 1550">
-    <animate attributeName="stroke-dashoffset" from="0" to="-1660" dur="8s" repeatCount="indefinite"/>
-  </rect>
-  <circle cx="474" cy="72" r="44" fill="#2563eb" opacity=".12">
-    <animate attributeName="r" values="38;48;38" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".08;.2;.08" dur="5s" repeatCount="indefinite"/>
-  </circle>
-    <g aria-label="Computer logo" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="447" y="45" width="54" height="39" rx="6" fill="#1f2937"/>
-    <rect x="452" y="50" width="44" height="29" rx="2.5" fill="#eff6ff" stroke="none"/>
-    <circle cx="457" cy="55" r="1.3" fill="#60a5fa" stroke="none"/>
-    <circle cx="462" cy="55" r="1.3" fill="#60a5fa" stroke="none"/>
-    <circle cx="467" cy="55" r="1.3" fill="#60a5fa" stroke="none"/>
-    <path d="M464 62l-4 4 4 4m8-8 4 4-4 4m-2-9-3 10" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
-    <path d="M470 84v5m-8 0h24l4 4h-32z" fill="#1f2937"/>
-  </g><text x="38" y="54" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">PROJETO 01</text>
-  <text x="38" y="119" fill="#1f2328" font-family="Segoe UI, Arial, sans-serif" font-size="35" font-weight="700">ERCEMAPI</text>
-  <text x="40" y="158" fill="#57606a" font-family="Segoe UI, Arial, sans-serif" font-size="17">Computação, educação e aprendizagem</text>
-  <rect x="38" y="190" width="52" height="32" rx="16" fill="#eaeef2"/><text x="64" y="211" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">OBI</text>
-  <rect x="98" y="190" width="48" height="32" rx="16" fill="#eaeef2"/><text x="122" y="211" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">IA</text>
-  <rect x="154" y="190" width="64" height="32" rx="16" fill="#eaeef2"/><text x="186" y="211" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">WEB</text>
-  <rect x="226" y="190" width="82" height="32" rx="16" fill="#eaeef2"/><text x="267" y="211" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">ANDROID</text>
-  <rect x="316" y="190" width="84" height="32" rx="16" fill="#eaeef2"/><text x="358" y="211" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">WINDOWS</text>
-  <text x="38" y="251" fill="#0969da" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">ABRIR REPOSITORIO</text>
+  <path d="M21,3 H557 V259 L539,277 H3 V21 Z" fill="url(#card)" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M21,3 H557 V259 L539,277 H3 V21 Z" fill="none" stroke="url(#accent)" stroke-width="2.8" stroke-dasharray="120 1560">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1680" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <rect x="3" y="30" width="4" height="30" fill="#0284c7"/>
+
+  <text x="34" y="43" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="800" letter-spacing="2.2">PROJETO 01</text>
+  <text x="194" y="43" fill="#0284c7" opacity=".75" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="end">[01]</text>
+  <rect x="208" y="35" width="7" height="5" rx="1" fill="#0284c7"/><rect x="218" y="35" width="7" height="5" rx="1" fill="#0284c7"/><rect x="228" y="35" width="7" height="5" rx="1" fill="#0284c7"/><rect x="238" y="35" width="7" height="5" rx="1" fill="#0284c7"/><rect x="248" y="35" width="7" height="5" rx="1" fill="#0284c7"/>
+
+  <g transform="translate(426, 26)">  <path d="M10,0 H102 V72 L92,82 H0 V10 Z" fill="#f1f5f9" stroke="#0284c7" stroke-opacity=".45" stroke-width="1.4"/>  <circle cx="51" cy="41" r="32" fill="#0284c7" opacity=".10">    <animate attributeName="r" values="28;35;28" dur="5s" repeatCount="indefinite"/>    <animate attributeName="opacity" values=".07;.18;.07" dur="5s" repeatCount="indefinite"/>  </circle>  <g transform="translate(-423, -24)" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">    <rect x="447" y="45" width="54" height="39" rx="5" fill="#1e293b"/>    <rect x="452" y="50" width="44" height="29" rx="2" fill="#eff6ff" stroke="none"/>    <circle cx="457" cy="55" r="1.3" fill="#0284c7" stroke="none"/>    <circle cx="462" cy="55" r="1.3" fill="#0284c7" stroke="none"/>    <circle cx="467" cy="55" r="1.3" fill="#0284c7" stroke="none"/>    <path d="M464 62l-4 4 4 4m8-8 4 4-4 4m-2-9-3 10" fill="none" stroke="#0284c7" stroke-width="2.1"/>    <path d="M470 84v5m-8 0h24l4 4h-32z" fill="#1e293b"/>  </g></g>
+
+  <text x="34" y="108" fill="#0f172a" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="32" font-weight="800">ERCEMAPI</text>
+  <text x="34" y="146" fill="#475569" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16" font-weight="500">Computação, educação e aprendizagem</text>
+
+  <path d="M40,180 H83 V202 L77,208 H34 V186 Z" fill="#eff6ff" stroke="#0284c7" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="58.5" y="198.2" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">OBI</text>
+  <path d="M97,180 H133 V202 L127,208 H91 V186 Z" fill="#eff6ff" stroke="#0284c7" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="112.0" y="198.2" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">IA</text>
+  <path d="M147,180 H190 V202 L184,208 H141 V186 Z" fill="#eff6ff" stroke="#0284c7" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="165.5" y="198.2" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">WEB</text>
+  <path d="M204,180 H279 V202 L273,208 H198 V186 Z" fill="#eff6ff" stroke="#0284c7" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="238.5" y="198.2" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">ANDROID</text>
+  <path d="M293,180 H368 V202 L362,208 H287 V186 Z" fill="#eff6ff" stroke="#0284c7" stroke-opacity=".55" stroke-width="1.3"/>
+  <text x="327.5" y="198.2" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="700" letter-spacing=".6" text-anchor="middle">WINDOWS</text>
+
+  <path d="M41,226 H528 V251 L521,258 H34 V233 Z" fill="#f1f5f9" stroke="#0284c7" stroke-opacity=".35" stroke-width="1.2"/>
+  <text x="48" y="246.5" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12.5" font-weight="800" letter-spacing=".8">&gt; ABRIR REPOSITÓRIO</text>
+  <text x="512" y="247" fill="#0284c7" font-family="Cascadia Code, Fira Code, SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="14" font-weight="800" text-anchor="end">↗</text>
 </svg>
