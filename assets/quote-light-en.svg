@@ -1,19 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 154" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" role="img" aria-labelledby="title description">
   <title id="title">QUOTE OF THE DAY</title>
-  <desc id="description">Simplicity does not precede complexity, but follows it. — Alan Perlis</desc>
+  <desc id="description">Everything should be built top-down, except the first time. — Alan Perlis</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fcfdff"/></linearGradient>
     <pattern id="rules" width="900" height="25" patternUnits="userSpaceOnUse" patternTransform="translate(0 28.5)"><path d="M0 24.5H900" stroke="#dbeafe" stroke-width="1"/></pattern>
-    <clipPath id="paper-clip" clipPathUnits="userSpaceOnUse"><path d="M 14.0 8.0 H 890.0 V 144.0 H 14.0 V 134.40 L 23.27 133.60 A 5.40 5.40 0 1 0 23.27 128.40 L 14.0 127.60 V 112.40 L 23.27 111.60 A 5.40 5.40 0 1 0 23.27 106.40 L 14.0 105.60 V 90.40 L 23.27 89.60 A 5.40 5.40 0 1 0 23.27 84.40 L 14.0 83.60 V 68.40 L 23.27 67.60 A 5.40 5.40 0 1 0 23.27 62.40 L 14.0 61.60 V 46.40 L 23.27 45.60 A 5.40 5.40 0 1 0 23.27 40.40 L 14.0 39.60 V 24.40 L 23.27 23.60 A 5.40 5.40 0 1 0 23.27 18.40 L 14.0 17.60 V 8.0 Z"/></clipPath>
+    <clipPath id="paper-clip" clipPathUnits="userSpaceOnUse"><path d="M 14.0 8.0 H 890.0 V 150.0 H 14.0 V 137.40 L 23.27 136.60 A 5.40 5.40 0 1 0 23.27 131.40 L 14.0 130.60 V 115.40 L 23.27 114.60 A 5.40 5.40 0 1 0 23.27 109.40 L 14.0 108.60 V 93.40 L 23.27 92.60 A 5.40 5.40 0 1 0 23.27 87.40 L 14.0 86.60 V 71.40 L 23.27 70.60 A 5.40 5.40 0 1 0 23.27 65.40 L 14.0 64.60 V 49.40 L 23.27 48.60 A 5.40 5.40 0 1 0 23.27 43.40 L 14.0 42.60 V 27.40 L 23.27 26.60 A 5.40 5.40 0 1 0 23.27 21.40 L 14.0 20.60 V 8.0 Z"/></clipPath>
   </defs>
-  <path d="M 14.0 8.0 H 890.0 V 144.0 H 14.0 V 134.40 L 23.27 133.60 A 5.40 5.40 0 1 0 23.27 128.40 L 14.0 127.60 V 112.40 L 23.27 111.60 A 5.40 5.40 0 1 0 23.27 106.40 L 14.0 105.60 V 90.40 L 23.27 89.60 A 5.40 5.40 0 1 0 23.27 84.40 L 14.0 83.60 V 68.40 L 23.27 67.60 A 5.40 5.40 0 1 0 23.27 62.40 L 14.0 61.60 V 46.40 L 23.27 45.60 A 5.40 5.40 0 1 0 23.27 40.40 L 14.0 39.60 V 24.40 L 23.27 23.60 A 5.40 5.40 0 1 0 23.27 18.40 L 14.0 17.60 V 8.0 Z" transform="translate(2 3.5)" fill="#000" opacity=".11"/>
-  <path d="M 14.0 8.0 H 890.0 V 144.0 H 14.0 V 134.40 L 23.27 133.60 A 5.40 5.40 0 1 0 23.27 128.40 L 14.0 127.60 V 112.40 L 23.27 111.60 A 5.40 5.40 0 1 0 23.27 106.40 L 14.0 105.60 V 90.40 L 23.27 89.60 A 5.40 5.40 0 1 0 23.27 84.40 L 14.0 83.60 V 68.40 L 23.27 67.60 A 5.40 5.40 0 1 0 23.27 62.40 L 14.0 61.60 V 46.40 L 23.27 45.60 A 5.40 5.40 0 1 0 23.27 40.40 L 14.0 39.60 V 24.40 L 23.27 23.60 A 5.40 5.40 0 1 0 23.27 18.40 L 14.0 17.60 V 8.0 Z" fill="url(#bg)"/>
+  <path d="M 14.0 8.0 H 890.0 V 150.0 H 14.0 V 137.40 L 23.27 136.60 A 5.40 5.40 0 1 0 23.27 131.40 L 14.0 130.60 V 115.40 L 23.27 114.60 A 5.40 5.40 0 1 0 23.27 109.40 L 14.0 108.60 V 93.40 L 23.27 92.60 A 5.40 5.40 0 1 0 23.27 87.40 L 14.0 86.60 V 71.40 L 23.27 70.60 A 5.40 5.40 0 1 0 23.27 65.40 L 14.0 64.60 V 49.40 L 23.27 48.60 A 5.40 5.40 0 1 0 23.27 43.40 L 14.0 42.60 V 27.40 L 23.27 26.60 A 5.40 5.40 0 1 0 23.27 21.40 L 14.0 20.60 V 8.0 Z" transform="translate(2 3.5)" fill="#000" opacity=".11"/>
+  <path d="M 14.0 8.0 H 890.0 V 150.0 H 14.0 V 137.40 L 23.27 136.60 A 5.40 5.40 0 1 0 23.27 131.40 L 14.0 130.60 V 115.40 L 23.27 114.60 A 5.40 5.40 0 1 0 23.27 109.40 L 14.0 108.60 V 93.40 L 23.27 92.60 A 5.40 5.40 0 1 0 23.27 87.40 L 14.0 86.60 V 71.40 L 23.27 70.60 A 5.40 5.40 0 1 0 23.27 65.40 L 14.0 64.60 V 49.40 L 23.27 48.60 A 5.40 5.40 0 1 0 23.27 43.40 L 14.0 42.60 V 27.40 L 23.27 26.60 A 5.40 5.40 0 1 0 23.27 21.40 L 14.0 20.60 V 8.0 Z" fill="url(#bg)"/>
   <g clip-path="url(#paper-clip)">
-    <rect width="900" height="154" fill="url(#rules)"/>
-    <line x1="54" y1="8" x2="54" y2="144" stroke="#fb7185" stroke-width="1.2" opacity=".38"/>
+    <rect width="900" height="160" fill="url(#rules)"/>
+    <line x1="54" y1="8" x2="54" y2="150" stroke="#fb7185" stroke-width="1.2" opacity=".38"/>
   </g>
-  <path d="M 14.0 8.0 H 890.0 V 144.0 H 14.0 V 134.40 L 23.27 133.60 A 5.40 5.40 0 1 0 23.27 128.40 L 14.0 127.60 V 112.40 L 23.27 111.60 A 5.40 5.40 0 1 0 23.27 106.40 L 14.0 105.60 V 90.40 L 23.27 89.60 A 5.40 5.40 0 1 0 23.27 84.40 L 14.0 83.60 V 68.40 L 23.27 67.60 A 5.40 5.40 0 1 0 23.27 62.40 L 14.0 61.60 V 46.40 L 23.27 45.60 A 5.40 5.40 0 1 0 23.27 40.40 L 14.0 39.60 V 24.40 L 23.27 23.60 A 5.40 5.40 0 1 0 23.27 18.40 L 14.0 17.60 V 8.0 Z" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M 14.0 8.0 H 890.0 V 150.0 H 14.0 V 137.40 L 23.27 136.60 A 5.40 5.40 0 1 0 23.27 131.40 L 14.0 130.60 V 115.40 L 23.27 114.60 A 5.40 5.40 0 1 0 23.27 109.40 L 14.0 108.60 V 93.40 L 23.27 92.60 A 5.40 5.40 0 1 0 23.27 87.40 L 14.0 86.60 V 71.40 L 23.27 70.60 A 5.40 5.40 0 1 0 23.27 65.40 L 14.0 64.60 V 49.40 L 23.27 48.60 A 5.40 5.40 0 1 0 23.27 43.40 L 14.0 42.60 V 27.40 L 23.27 26.60 A 5.40 5.40 0 1 0 23.27 21.40 L 14.0 20.60 V 8.0 Z" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linejoin="round"/>
   <text x="70" y="36" fill="#0969da" font-family="Segoe Script, Brush Script MT, cursive" font-size="14" font-weight="600" letter-spacing=".5">QUOTE OF THE DAY</text>
-  <text x="70" y="70" fill="#1f2328" font-family="Segoe Script, Brush Script MT, cursive" font-size="18">“Simplicity does not precede complexity, but follows it.”</text>
-  <text x="866" y="130" fill="#57606a" font-family="Segoe Script, Brush Script MT, cursive" font-size="15" text-anchor="end">— Alan Perlis</text>
+  <text x="70" y="70" fill="#1f2328" font-family="Segoe Script, Brush Script MT, cursive" font-size="18">“Everything should be built top-down, except the first</text>
+  <text x="70" y="95" fill="#1f2328" font-family="Segoe Script, Brush Script MT, cursive" font-size="18">time.”</text>
+  <text x="866" y="136" fill="#57606a" font-family="Segoe Script, Brush Script MT, cursive" font-size="15" text-anchor="end">— Alan Perlis</text>
 </svg>
